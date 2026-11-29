@@ -1,0 +1,3330 @@
+{
+  "games": {
+    "space": {
+      "title": "Sứ mệnh Vũ trụ Liên kết",
+      "subtitle": "Hành trình khám phá 5 hành tinh và thu thập sao tri thức",
+      "emoji": "🚀",
+      "theme": "sky",
+      "maxQuestions": 5
+    },
+    "factory": {
+      "title": "Nhà máy Ion Kỳ Diệu",
+      "subtitle": "Vận hành dây chuyền – sản xuất tinh thể bằng kiến thức",
+      "emoji": "🏭",
+      "theme": "peach",
+      "maxQuestions": 5
+    },
+    "race": {
+      "title": "Đường đua Orbital",
+      "subtitle": "Tăng tốc trên đường đua electron, Lewis và orbital",
+      "emoji": "🏎️",
+      "theme": "mint",
+      "maxQuestions": 6
+    },
+    "detective": {
+      "title": "Thám tử Phân tử",
+      "subtitle": "Giải mã 5 vụ án hóa học bằng các manh mối",
+      "emoji": "🔎",
+      "theme": "lavender",
+      "maxQuestions": 6
+    },
+    "castle": {
+      "title": "Lâu đài Octet",
+      "subtitle": "Mở 5 cánh cổng bằng chìa khóa kiến thức",
+      "emoji": "🏰",
+      "theme": "rose",
+      "maxQuestions": 6
+    }
+  },
+  "stages": {
+    "space": [
+      {
+        "id": "octet",
+        "name": "Hành tinh Octet",
+        "icon": "⚛️",
+        "desc": "Nhường, nhận, góp chung electron"
+      },
+      {
+        "id": "ion",
+        "name": "Hành tinh Ion",
+        "icon": "🧲",
+        "desc": "Cation, anion và tinh thể"
+      },
+      {
+        "id": "covalent",
+        "name": "Hành tinh Lewis",
+        "icon": "🪢",
+        "desc": "Cặp electron và cấu tạo phân tử"
+      },
+      {
+        "id": "hydrogen",
+        "name": "Hành tinh Tương tác",
+        "icon": "💧",
+        "desc": "Liên kết hydrogen, van der Waals"
+      },
+      {
+        "id": "review",
+        "name": "Trạm Không gian Tổng ôn",
+        "icon": "🌠",
+        "desc": "Tổng hợp năm mảng kiến thức"
+      }
+    ],
+    "factory": [
+      {
+        "id": "electron",
+        "name": "Cổng Electron",
+        "icon": "⚡",
+        "desc": "Xu hướng nhường và nhận electron"
+      },
+      {
+        "id": "ionize",
+        "name": "Trạm Tạo ion",
+        "icon": "🔋",
+        "desc": "Ion dương và ion âm"
+      },
+      {
+        "id": "formula",
+        "name": "Máy Ghép công thức",
+        "icon": "🏭",
+        "desc": "Trung hòa điện tích, lập công thức"
+      },
+      {
+        "id": "crystal",
+        "name": "Lò Kết tinh",
+        "icon": "💎",
+        "desc": "Tinh thể ion và tính chất"
+      },
+      {
+        "id": "quality",
+        "name": "Trạm Kiểm định",
+        "icon": "✅",
+        "desc": "Chọn vật liệu và ứng dụng"
+      }
+    ],
+    "race": [
+      {
+        "id": "warmup",
+        "name": "Vạch xuất phát",
+        "icon": "🏁",
+        "desc": "Khởi động với quy tắc octet"
+      },
+      {
+        "id": "ionic",
+        "name": "Đường tăng tốc",
+        "icon": "🚀",
+        "desc": "Ion và liên kết ion"
+      },
+      {
+        "id": "lewis",
+        "name": "Khúc cua Lewis",
+        "icon": "🧩",
+        "desc": "Liên kết cộng hóa trị"
+      },
+      {
+        "id": "orbital",
+        "name": "Vòng xoáy Orbital",
+        "icon": "🌀",
+        "desc": "Orbital và liên kết σ, π"
+      },
+      {
+        "id": "final",
+        "name": "Đích tri thức",
+        "icon": "🏆",
+        "desc": "Tương tác và độ phân cực"
+      }
+    ],
+    "detective": [
+      {
+        "id": "electrons",
+        "name": "Electron mất tích",
+        "icon": "🔎",
+        "desc": "Truy tìm electron hóa trị"
+      },
+      {
+        "id": "crystal",
+        "name": "Bí mật tinh thể",
+        "icon": "🔷",
+        "desc": "Phân tích liên kết ion"
+      },
+      {
+        "id": "lewis",
+        "name": "Mật mã Lewis",
+        "icon": "🧬",
+        "desc": "Giải mã các cặp electron"
+      },
+      {
+        "id": "dipole",
+        "name": "Dấu vết phân cực",
+        "icon": "🧭",
+        "desc": "Suy luận độ phân cực"
+      },
+      {
+        "id": "intermolecular",
+        "name": "Phòng thí nghiệm bí ẩn",
+        "icon": "🧪",
+        "desc": "Phân tích lực giữa các phân tử"
+      }
+    ],
+    "castle": [
+      {
+        "id": "electrons",
+        "name": "Bí ẩn Bát tử",
+        "icon": "🔑",
+        "desc": "Quy tắc octet"
+      },
+      {
+        "id": "crystal",
+        "name": "Tháp Ion",
+        "icon": "🏰",
+        "desc": "Tinh thể ion"
+      },
+      {
+        "id": "lewis",
+        "name": "Mật mã Lewis",
+        "icon": "🗝️",
+        "desc": "Liên kết cộng hóa trị"
+      },
+      {
+        "id": "dipole",
+        "name": "La bàn Phân cực",
+        "icon": "🧭",
+        "desc": "Độ âm điện và độ phân cực"
+      },
+      {
+        "id": "intermolecular",
+        "name": "Tháp Tương tác",
+        "icon": "✨",
+        "desc": "Liên kết hydrogen và van der Waals"
+      }
+    ]
+  },
+  "references": {
+    "space": {
+      "octet": [
+        "SRC-01-013",
+        "SRC-01-015",
+        "SRC-01-021",
+        "SRC-01-024",
+        "SRC-01-026",
+        "SRC-01-011",
+        "SRC-01-012",
+        "SRC-01-049",
+        "SRC-01-023",
+        "SRC-01-036"
+      ],
+      "ion": [
+        "SRC-02-017",
+        "SRC-02-023",
+        "SRC-02-014",
+        "SRC-02-018-e1376203",
+        "SRC-02-021",
+        "SRC-02-024",
+        "SRC-02-049",
+        "SRC-02-025",
+        "SRC-02-030",
+        "SRC-02-035"
+      ],
+      "covalent": [
+        "SRC-03-024",
+        "SRC-03-044",
+        "SRC-03-017",
+        "SRC-03-018",
+        "SRC-03-021",
+        "SRC-03-025",
+        "SRC-03-032",
+        "SRC-03-046-2d9521f5",
+        "SRC-03-054",
+        "SRC-05-020"
+      ],
+      "hydrogen": [
+        "SRC-04-020",
+        "SRC-04-023",
+        "SRC-04-017",
+        "SRC-04-018",
+        "SRC-04-019",
+        "SRC-04-021",
+        "SRC-04-031",
+        "SRC-05-035",
+        "SRC-04-026",
+        "SRC-04-027"
+      ],
+      "review": [
+        "SRC-05-036",
+        "SRC-06-010",
+        "SRC-05-028",
+        "SRC-05-034",
+        "SRC-05-040",
+        "SRC-05-018",
+        "SRC-05-030-483b81f9",
+        "SRC-05-043",
+        "SRC-06-023",
+        "SRC-06-011"
+      ]
+    },
+    "factory": {
+      "electron": [
+        "ION-001",
+        "ION-002",
+        "ION-003",
+        "ION-004",
+        "ION-005",
+        "ION-027",
+        "ION-028"
+      ],
+      "ionize": [
+        "ION-006",
+        "ION-007",
+        "ION-008",
+        "ION-009",
+        "ION-010",
+        "ION-029",
+        "ION-030"
+      ],
+      "formula": [
+        "ION-011",
+        "ION-012",
+        "ION-013",
+        "ION-014",
+        "ION-015",
+        "ION-016",
+        "ION-031"
+      ],
+      "crystal": [
+        "ION-017",
+        "ION-018",
+        "ION-019",
+        "ION-020",
+        "ION-021",
+        "ION-032",
+        "ION-033"
+      ],
+      "quality": [
+        "ION-022",
+        "ION-023",
+        "ION-024",
+        "ION-025",
+        "ION-026",
+        "ION-034",
+        "ION-035"
+      ]
+    },
+    "race": {
+      "warmup": [
+        "SRC-01-013",
+        "SRC-01-015",
+        "SRC-01-023",
+        "SRC-01-028",
+        "SRC-05-050-7eb6df00",
+        "SRC-06-008",
+        "SRC-06-005",
+        "SRC-08-001-8ad515ee"
+      ],
+      "ionic": [
+        "SRC-02-017",
+        "SRC-02-023",
+        "SRC-02-025",
+        "SRC-02-029",
+        "SRC-02-034",
+        "SRC-02-047",
+        "SRC-07-013",
+        "SRC-05-021"
+      ],
+      "lewis": [
+        "SRC-03-021",
+        "SRC-03-023",
+        "SRC-03-024",
+        "SRC-03-028",
+        "SRC-03-029",
+        "SRC-03-046-2d9521f5",
+        "SRC-03-047",
+        "SRC-03-048",
+        "SRC-05-022-c29f1a9c"
+      ],
+      "orbital": [
+        "SRC-03-025",
+        "SRC-03-036",
+        "SRC-03-037",
+        "SRC-03-038",
+        "SRC-03-040",
+        "SRC-03-044",
+        "SRC-03-050",
+        "SRC-03-054",
+        "SRC-05-036",
+        "SRC-07-019"
+      ],
+      "final": [
+        "SRC-03-017",
+        "SRC-05-023",
+        "SRC-05-046",
+        "SRC-04-018",
+        "SRC-04-020",
+        "SRC-04-021",
+        "SRC-04-027",
+        "SRC-04-030",
+        "SRC-08-019",
+        "SRC-05-018"
+      ]
+    },
+    "detective": {
+      "electrons": [
+        "SRC-01-013",
+        "SRC-01-015",
+        "SRC-01-023",
+        "SRC-01-027",
+        "SRC-01-029",
+        "SRC-01-030",
+        "SRC-01-037",
+        "SRC-06-008",
+        "SRC-08-001-8ad515ee",
+        "SRC-05-050-7eb6df00"
+      ],
+      "crystal": [
+        "SRC-02-017",
+        "SRC-02-018-e1376203",
+        "SRC-02-025",
+        "SRC-02-028",
+        "SRC-02-031",
+        "SRC-02-034",
+        "SRC-05-021",
+        "SRC-06-013",
+        "SRC-07-013",
+        "SRC-07-012"
+      ],
+      "lewis": [
+        "SRC-03-021",
+        "SRC-03-024",
+        "SRC-03-025",
+        "SRC-03-028",
+        "SRC-03-029",
+        "SRC-03-036",
+        "SRC-03-037",
+        "SRC-03-047",
+        "SRC-03-040",
+        "SRC-03-048"
+      ],
+      "dipole": [
+        "SRC-03-017",
+        "SRC-03-018",
+        "SRC-03-023",
+        "SRC-05-022-c29f1a9c",
+        "SRC-05-023",
+        "SRC-05-030-483b81f9",
+        "SRC-05-046",
+        "SRC-05-047",
+        "SRC-05-056",
+        "SRC-03-050"
+      ],
+      "intermolecular": [
+        "SRC-04-017",
+        "SRC-04-020",
+        "SRC-04-021",
+        "SRC-04-027",
+        "SRC-04-030",
+        "SRC-04-031",
+        "SRC-04-037",
+        "SRC-04-040",
+        "SRC-08-019",
+        "SRC-08-012"
+      ]
+    },
+    "castle": {
+      "electrons": [
+        "SRC-01-013",
+        "SRC-01-015",
+        "SRC-01-023",
+        "SRC-01-027",
+        "SRC-01-029",
+        "SRC-01-030",
+        "SRC-01-037",
+        "SRC-06-008",
+        "SRC-08-001-8ad515ee",
+        "SRC-05-050-7eb6df00"
+      ],
+      "crystal": [
+        "SRC-02-017",
+        "SRC-02-018-e1376203",
+        "SRC-02-025",
+        "SRC-02-028",
+        "SRC-02-031",
+        "SRC-02-034",
+        "SRC-05-021",
+        "SRC-06-013",
+        "SRC-07-013",
+        "SRC-07-012"
+      ],
+      "lewis": [
+        "SRC-03-021",
+        "SRC-03-024",
+        "SRC-03-025",
+        "SRC-03-028",
+        "SRC-03-029",
+        "SRC-03-036",
+        "SRC-03-037",
+        "SRC-03-047",
+        "SRC-03-040",
+        "SRC-03-048"
+      ],
+      "dipole": [
+        "SRC-03-017",
+        "SRC-03-018",
+        "SRC-03-023",
+        "SRC-05-022-c29f1a9c",
+        "SRC-05-023",
+        "SRC-05-030-483b81f9",
+        "SRC-05-046",
+        "SRC-05-047",
+        "SRC-05-056",
+        "SRC-03-050"
+      ],
+      "intermolecular": [
+        "SRC-04-017",
+        "SRC-04-020",
+        "SRC-04-021",
+        "SRC-04-027",
+        "SRC-04-030",
+        "SRC-04-031",
+        "SRC-04-037",
+        "SRC-04-040",
+        "SRC-08-019",
+        "SRC-08-012"
+      ]
+    }
+  },
+  "questions": {
+    "SRC-01-013": {
+      "id": "SRC-01-013",
+      "prompt": "Nguyên tử nào sau đây có lớp electron ngoài cùng bền vững?",
+      "choices": [
+        "Na (Z = 11).",
+        "Cl (Z = 17).",
+        "Ne (Z = 10).",
+        "Al (Z = 13)."
+      ],
+      "answer": "C",
+      "explanation": "Neon là khí hiếm có cấu hình electron lớp ngoài cùng đã bão hòa.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-013",
+      "source_no": 13,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-015": {
+      "id": "SRC-01-015",
+      "prompt": "Nguyên tử X có 9 electron. Ion được tạo thành từ X theo quy tắc octet có số electron là",
+      "choices": [
+        "8 electron.",
+        "9 electron.",
+        "10 electron.",
+        "12 electron."
+      ],
+      "answer": "C",
+      "explanation": "Nguyên tử có 9 electron là fluorine, nhận 1 electron để tạo F⁻ với 10 electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-015",
+      "source_no": 15,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-021": {
+      "id": "SRC-01-021",
+      "prompt": "Nguyên tử aluminium nhường đi 3 electron thì ion tạo thành có cấu hình electron nguyên tử nguyên tố",
+      "choices": [
+        "sodium (Na).",
+        "magnesium (Mg).",
+        "silicon (Si).",
+        "neon (Ne)."
+      ],
+      "answer": "D",
+      "explanation": "Al mất 3 electron tạo Al³⁺ có 10 electron, cùng cấu hình electron với neon.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-021",
+      "source_no": 21,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-01-024": {
+      "id": "SRC-01-024",
+      "prompt": "Khi hình thành liên kết hóa học, nguyên tử có số hiệu nào sau đây có xu hướng nhường 2 electron để đạt tới cấu hình electron bền vững theo quy tắc octet?",
+      "choices": [
+        "(Z=12).",
+        "(Z=9).",
+        "(Z=11).",
+        "(Z=10)."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: (Z=12). Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-024",
+      "source_no": 24,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-01-026": {
+      "id": "SRC-01-026",
+      "prompt": "Quá trình nào sau đây biểu diễn sự hình thành ion của nguyên tử S (Z = 16) theo quy tắc octet?",
+      "choices": [
+        "S + 2e S2-.",
+        "S S2+ + 2e.",
+        "S S6+ + 6e.",
+        "S S2- + 2e."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: S + 2e S2-. Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-026",
+      "source_no": 26,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-01-011": {
+      "id": "SRC-01-011",
+      "prompt": "Nguyên tử oxygen (Z = 8) có xu hướng nhường hay nhận bao nhiêu electron để đạt lớp vỏ thoả mãn quy tắc octet? Chọn phương án đúng.",
+      "choices": [
+        "Nhường 6 electron.",
+        "Nhận 2 electron.",
+        "Nhường 8 electron.",
+        "Nhận 6 electron."
+      ],
+      "answer": "B",
+      "explanation": "Oxygen có 6 electron lớp ngoài cùng, cần nhận thêm 2 electron để đạt octet và tạo O²⁻.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-011",
+      "source_no": 11,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-01-012": {
+      "id": "SRC-01-012",
+      "prompt": "Nguyên tử lithium (Z = 3) có xu hướng nhường hay nhận bao nhiêu electron để lớp vỏ thoả mãn quy tắc octet? Chọn phương án đúng.",
+      "choices": [
+        "Nhường 1 electron.",
+        "Nhận 7 electron.",
+        "Nhường 11 electron.",
+        "Nhận 1 electron."
+      ],
+      "answer": "A",
+      "explanation": "Lithium có cấu hình 1s²2s¹, nhường 1 electron để tạo Li⁺ với cấu hình bền của He.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-012",
+      "source_no": 12,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-01-049": {
+      "id": "SRC-01-049",
+      "prompt": "Nguyên tử của nguyên tố X có electron ở mức năng lượng cao nhất là 3p. Nguyên tử của nguyên tố Y cũng có electron ở mức năng lượng 3p và có một electron ở lớp ngoài cùng. Nguyên tử X và Y có số electron hơn kém nhau là 2. Ion được tạo thành từ X, Y lần lượt mang điện tích:",
+      "choices": [
+        "dương; dương.",
+        "âm; dương.",
+        "dương; âm.",
+        "âm; âm."
+      ],
+      "answer": "B",
+      "explanation": "Y có 19 electron (K), vì Y có cấu hình 4s¹. X ít hơn Y 2 electron nên X có 17 electron (Cl). Cl nhận 1e tạo Cl⁻, K nhường 1e tạo K⁺.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 4,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-049",
+      "source_no": 49,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-01-023": {
+      "id": "SRC-01-023",
+      "prompt": "Để đạt được quy tắc octet, nguyên tử nitrogen (Z = 7) phải nhận thêm",
+      "choices": [
+        "2 electron.",
+        "1 electron.",
+        "3 electron.",
+        "4 electron."
+      ],
+      "answer": "C",
+      "explanation": "Nitrogen có 5 electron hóa trị, nhận thêm 3 electron để đủ 8 electron ở lớp ngoài cùng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-023",
+      "source_no": 23,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-036": {
+      "id": "SRC-01-036",
+      "prompt": "Liên kết hóa học là",
+      "choices": [
+        "sự kết hợp giữa các hạt cơ bản hình thành nguyên tử bền vững.",
+        "sự kết hợp giữa các nguyên tử tạo thành phân tử hay tinh thể bền vững hơn.",
+        "sự kết hợp của các phân tử hình thành các chất bền vững.",
+        "sự kết hợp của chất tạo thành vật thể bền vững."
+      ],
+      "answer": "B",
+      "explanation": "Phương án B là phương án phù hợp: sự kết hợp giữa các nguyên tử tạo thành phân tử hay tinh thể bền vững hơn. Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-036",
+      "source_no": 36,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-02-017": {
+      "id": "SRC-02-017",
+      "prompt": "Trong ion Na+:",
+      "choices": [
+        "số electron nhiều hơn số proton",
+        "số proton nhiều hơn số electron.",
+        "số electron bằng số proton.",
+        "số electron bằng hai lần số proton."
+      ],
+      "answer": "B",
+      "explanation": "Ion Na⁺ có 11 proton và 10 electron, nên số proton lớn hơn số electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-017",
+      "source_no": 17,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-02-023": {
+      "id": "SRC-02-023",
+      "prompt": "Chỉ ra nội dung sai khi nói về ion?",
+      "choices": [
+        "Ion là phần tử mang điện.",
+        "Ion âm gọi là cation, ion dương gọi là anion.",
+        "Ion có thể chia thành ion đơn nguyên tử và ion đa nguyên tử.",
+        "Ion được hình thành khi nguyên tử nhường hay nhận electron."
+      ],
+      "answer": "B",
+      "explanation": "Phương án B là phương án phù hợp: Ion âm gọi là cation, ion dương gọi là anion. Kiến thức thuộc nội dung ion trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-023",
+      "source_no": 23,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race"
+      ]
+    },
+    "SRC-02-014": {
+      "id": "SRC-02-014",
+      "prompt": "Ion Mg2+ có cấu hình electron giống cấu hình electron của khí hiếm nào?",
+      "choices": [
+        "Helium.",
+        "Neon.",
+        "Argon.",
+        "Krypton."
+      ],
+      "answer": "B",
+      "explanation": "Mg (Z = 12) nhường 2 electron tạo Mg²⁺ (10 electron), có cấu hình của Ne.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-014",
+      "source_no": 14,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-02-021": {
+      "id": "SRC-02-021",
+      "prompt": "Số electron trong các cation: Na+, Mg2+, Al3+ đều bằng",
+      "choices": [
+        "11.",
+        "12.",
+        "10.",
+        "13."
+      ],
+      "answer": "C",
+      "explanation": "Na⁺, Mg²⁺ và Al³⁺ đều có 10 electron, cùng cấu hình của Ne.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-021",
+      "source_no": 21,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-02-024": {
+      "id": "SRC-02-024",
+      "prompt": "Nguyên tử R tạo được cation R+.Cấu hình electron ở phân lớp ngoài cùng của R+ (ở trạng thái cơ bản)là 2p6. Tổng số hạt mang điện trong nguyên tử R là",
+      "choices": [
+        "10",
+        "11",
+        "22",
+        "23"
+      ],
+      "answer": "C",
+      "explanation": "R⁺ có 10 electron (cấu hình Ne), nên nguyên tử R có 11 proton và 11 electron. Tổng số hạt mang điện là 22.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-024",
+      "source_no": 24,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-02-049": {
+      "id": "SRC-02-049",
+      "prompt": "ZnO là một hợp chất ion được sử dụng nhiều trong kem chống nắng. Bán kính của nguyên tử O như thế nào so với bán kính của anion trong tinh thể ZnO?",
+      "choices": [
+        "Bằng nhau.",
+        "Bán kính của O lớn hơn của Q",
+        "Bán kính của O nhỏ hơn của O2-.",
+        "Không dự đoán được."
+      ],
+      "answer": "C",
+      "explanation": "Phương án C là phương án phù hợp: Bán kính của O nhỏ hơn của O2-. Kiến thức thuộc nội dung ion trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-049",
+      "source_no": 49,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-02-025": {
+      "id": "SRC-02-025",
+      "prompt": "Liên kết ion có bản chất là",
+      "choices": [
+        "Sự dùng chung các electron.",
+        "Lực hút tĩnh điện của các ion mang điện tích trái dấu.",
+        "Lực hút tĩnh điện giữa cation kim loại với các electron tự do.",
+        "Lực hút giữa các phân tử"
+      ],
+      "answer": "B",
+      "explanation": "Bản chất liên kết ion là lực hút tĩnh điện giữa các ion mang điện trái dấu.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-025",
+      "source_no": 25,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-02-030": {
+      "id": "SRC-02-030",
+      "prompt": "Phân tử KCl được hình thành do:",
+      "choices": [
+        "Sự kết hợp giữa nguyên tử K và nguyên tử Cl.",
+        "Sự kết hợp giữa ion K+ và ion Cl2-.",
+        "Sự kết hợp giữa ion K- và ion Cl+.",
+        "Sự kết hợp giữa ion K+ và ion Cl-."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: Sự kết hợp giữa ion K+ và ion Cl-. Kiến thức thuộc nội dung ion trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-030",
+      "source_no": 30,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-02-035": {
+      "id": "SRC-02-035",
+      "prompt": "Hợp chất A có các tính chất sau: Ở thể rắn trong điều kiện thường, dễ tan trong nước tạo dung dịch dẫn điện được. Hợp chất A là",
+      "choices": [
+        "sodium chloride.",
+        "glucose.",
+        "sucrose.",
+        "fructose."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: sodium chloride. Kiến thức thuộc nội dung ion trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-035",
+      "source_no": 35,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-03-024": {
+      "id": "SRC-03-024",
+      "prompt": "Chất vừa có liên kết cộng hoá trị phân cực, vừa có liên kết cộng hoá trị không phân cực là",
+      "choices": [
+        "CO2.",
+        "H2O.",
+        "NH3.",
+        "C2F6."
+      ],
+      "answer": "D",
+      "explanation": "C₂F₆ có các liên kết C–C không phân cực và C–F phân cực.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-024",
+      "source_no": 24,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-044": {
+      "id": "SRC-03-044",
+      "prompt": "Trong nguyên tử C, những electron có khả năng tham gia hình thành liên kết cộng hoá trị thuộc phân lớp nào sau đây?",
+      "choices": [
+        "1s",
+        "2s.",
+        "2s,2p.",
+        "1s, 2s, 2p."
+      ],
+      "answer": "C",
+      "explanation": "Phương án C là phương án phù hợp: 2s,2p. Kiến thức thuộc nội dung covalent trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-044",
+      "source_no": 44,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race"
+      ]
+    },
+    "SRC-03-017": {
+      "id": "SRC-03-017",
+      "prompt": "Hợp chất nào sau đây có liên kết cộng hóa trị không phân cực?",
+      "choices": [
+        "LiCl",
+        "CF2Cl2",
+        "CHCl3",
+        "N2"
+      ],
+      "answer": "D",
+      "explanation": "N₂ gồm hai nguyên tử N giống nhau nên liên kết N≡N là cộng hóa trị không phân cực.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-017",
+      "source_no": 17,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-018": {
+      "id": "SRC-03-018",
+      "prompt": "Hợp chất nào sau đây có phân tử phân cực?",
+      "choices": [
+        "H2",
+        "CHCl3",
+        "CH4",
+        "N2"
+      ],
+      "answer": "B",
+      "explanation": "CHCl₃ có dạng phân tử không đối xứng, các moment lưỡng cực không triệt tiêu.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-018",
+      "source_no": 18,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-021": {
+      "id": "SRC-03-021",
+      "prompt": "Trong phân tử ammonia (NH3), số cặp electron chung giữa nguyên tử nitrogen và các nguyên tử hydrogen là",
+      "choices": [
+        "3.",
+        "2.",
+        "1.",
+        "4."
+      ],
+      "answer": "A",
+      "explanation": "NH₃ có ba liên kết đơn N–H nên có ba cặp electron dùng chung.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-021",
+      "source_no": 21,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-025": {
+      "id": "SRC-03-025",
+      "prompt": "Số liên kết σ và π có trong phân tử C2H4 lần lượt là",
+      "choices": [
+        "4 và 0.",
+        "2 và 0.",
+        "1 và 1.",
+        "5 và 1."
+      ],
+      "answer": "D",
+      "explanation": "Ethene có cấu trúc H₂C=CH₂: 4 liên kết C–H (σ), một liên kết C=C (1σ + 1π); tổng 5σ, 1π.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-025",
+      "source_no": 25,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-032": {
+      "id": "SRC-03-032",
+      "prompt": "Đặt độ dài các liên kết N – N, N = N và N ≡ N lần lượt là lại I1 ; I2 và I3. Thứ tự tăng dần độ dài các liên kết là",
+      "choices": [
+        "I1 ; I2 ; I3.",
+        "I1 ; I3 ; I2.",
+        "I2 ; I1 ; I3.",
+        "I3 ; I2 ; I1."
+      ],
+      "answer": "D",
+      "explanation": "Độ dài liên kết N≡N ngắn hơn N=N, và N=N ngắn hơn N–N.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-032",
+      "source_no": 32,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-03-054": {
+      "id": "SRC-03-054",
+      "prompt": "Số lượng electron tham gia hình thành liên kết đơn, đôi và ba lần lượt là",
+      "choices": [
+        "1, 2 và 3.",
+        "2, 4 và 6.",
+        "1, 3 và 5.",
+        "2, 3 và 4."
+      ],
+      "answer": "B",
+      "explanation": "Liên kết đơn, đôi, ba lần lượt có 1, 2, 3 cặp electron chung, tức 2, 4, 6 electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-054",
+      "source_no": 54,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race"
+      ]
+    },
+    "SRC-05-020": {
+      "id": "SRC-05-020",
+      "prompt": "Dãy gồm các chất chứa liên kết cộng hóa trị không phân cực là?",
+      "choices": [
+        "Cl2; O3; H2O.",
+        "K2O; Cl2; O3.",
+        "O2; O3; H2O.",
+        "O3; O2; H2."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: O3; O2; H2. Kiến thức thuộc nội dung covalent trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-020",
+      "source_no": 20,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-04-020": {
+      "id": "SRC-04-020",
+      "prompt": "Các nguyên tố nào sau đây thường tạo được liên kết hydrogen?",
+      "choices": [
+        "F, Cl, N.",
+        "F, O, N.",
+        "O, N, P.",
+        "S, O, N."
+      ],
+      "answer": "B",
+      "explanation": "Các nguyên tố N, O, F thường tham gia tạo liên kết hydrogen mạnh.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-020",
+      "source_no": 20,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-04-023": {
+      "id": "SRC-04-023",
+      "prompt": "Khi hiếm nào dưới đây có nhiệt độ sôi thấp nhất?",
+      "choices": [
+        "Ne.",
+        "Xe.",
+        "Ar.",
+        "Kr."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: Ne. Kiến thức thuộc nội dung hydrogen trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-023",
+      "source_no": 23,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-04-017": {
+      "id": "SRC-04-017",
+      "prompt": "Hợp chất nào dưới đây tạo được liên kết hydrogen liên phân tử?",
+      "choices": [
+        "CH4.",
+        "H₂O.",
+        "PH3.",
+        "H2S."
+      ],
+      "answer": "B",
+      "explanation": "H₂O có liên kết O–H phân cực và các cặp electron riêng trên O, tạo được liên kết hydrogen liên phân tử.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-017",
+      "source_no": 17,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-04-018": {
+      "id": "SRC-04-018",
+      "prompt": "Chất nào sau đây có thể tạo được liên kết hydrogen?",
+      "choices": [
+        "C2H6.",
+        "KCl.",
+        "PH3.",
+        "CH3OH."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: CH3OH. Kiến thức thuộc nội dung hydrogen trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-018",
+      "source_no": 18,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race"
+      ]
+    },
+    "SRC-04-019": {
+      "id": "SRC-04-019",
+      "prompt": "Chất nào sau đây có nhiệt độ nóng chảy cao nhất?",
+      "choices": [
+        "I2.",
+        "Br2.",
+        "Cl2.",
+        "F2."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: I2. Kiến thức thuộc nội dung hydrogen trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-019",
+      "source_no": 19,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-04-021": {
+      "id": "SRC-04-021",
+      "prompt": "Mỗi phân tử H2O có thể tạo được tối đa bao nhiêu liên kết hydrogen với phân tử H2O khác?",
+      "choices": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "D",
+      "explanation": "Một phân tử H₂O có thể cho 2 và nhận 2 liên kết hydrogen, tối đa 4 liên kết với phân tử H₂O khác.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-021",
+      "source_no": 21,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-04-031": {
+      "id": "SRC-04-031",
+      "prompt": "Dãy các chất nào sau đây xếp theo thứ tự nhiệt độ sôi tăng dần?",
+      "choices": [
+        "H2O, H2S, CH4.",
+        "H2S, CH4, H2O.",
+        "CH4, H2O, H2S.",
+        "CH4, H2S, H2O."
+      ],
+      "answer": "D",
+      "explanation": "Trong ba chất CH₄, H₂S, H₂O, H₂O có liên kết hydrogen nên sôi cao nhất; CH₄ thấp nhất.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-031",
+      "source_no": 31,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-05-035": {
+      "id": "SRC-05-035",
+      "prompt": "Số kiểu liên kết hydrogen tối đa có trong dung dịch ethanol là",
+      "choices": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "D",
+      "explanation": "Giữa ethanol–ethanol, nước–nước và hai hướng ethanol–nước có tối đa 4 kiểu cho/nhận liên kết hydrogen.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-035",
+      "source_no": 35,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-04-026": {
+      "id": "SRC-04-026",
+      "prompt": "Chất nào sau đây có thể tạo liên kết hydrogen?",
+      "choices": [
+        "PF3.",
+        "CH4.",
+        "CH3OH.",
+        "H2S."
+      ],
+      "answer": "C",
+      "explanation": "CH₃OH có nhóm O–H và cặp electron riêng ở O nên có thể tạo liên kết hydrogen.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-026",
+      "source_no": 26,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-04-027": {
+      "id": "SRC-04-027",
+      "prompt": "Chất nào sau đây không thể tạo được liên kết hydrogen?",
+      "choices": [
+        "H2O.",
+        "CH4.",
+        "CH3OH.",
+        "NH3."
+      ],
+      "answer": "B",
+      "explanation": "CH₄ không có liên kết H–N, H–O hay H–F nên không tự tạo liên kết hydrogen kiểu đang học.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-027",
+      "source_no": 27,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-05-036": {
+      "id": "SRC-05-036",
+      "prompt": "Trong phân tử C2H4 có các loại xen phủ orbital nào sau đây?",
+      "choices": [
+        "Chỉ có xen phủ trục.",
+        "Không có loại xen phủ nào.",
+        "Xen phủ trục và xen phủ bên.",
+        "Chỉ có xen phủ bên."
+      ],
+      "answer": "C",
+      "explanation": "C₂H₄ có liên kết σ do xen phủ trục và π do xen phủ bên.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-036",
+      "source_no": 36,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race"
+      ]
+    },
+    "SRC-06-010": {
+      "id": "SRC-06-010",
+      "prompt": "Khi nguyên tử nhường electron sẽ tạo thành",
+      "choices": [
+        "phân tử.",
+        "ion.",
+        "cation.",
+        "anion."
+      ],
+      "answer": "C",
+      "explanation": "Nguyên tử nhường electron tạo ion mang điện tích dương (cation).",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+      "origin_id": "06-010",
+      "source_no": 10,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-05-028": {
+      "id": "SRC-05-028",
+      "prompt": "Trong sự hình thành phân tử lithium fluoride (LiF), ion lithium và ion fluoride đã lần lượt đạt được cấu hình electron bền của các khi hiếm nào?",
+      "choices": [
+        "Helium và neon.",
+        "Helium và argon.",
+        "Neon và argon.",
+        "Cùng là neon."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: Helium và neon. Kiến thức thuộc nội dung review trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-028",
+      "source_no": 28,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-05-034": {
+      "id": "SRC-05-034",
+      "prompt": "Phát biểu nào sau đây sai khi nói về ion?",
+      "choices": [
+        "Ion là phần tử mang điện.",
+        "Ion âm gọi là cation, ion dương gọi là anion.",
+        "Ion có thể chia thành ion đơn nguyên tử và ion đa nguyên tử.",
+        "Ion được hình thành khi nguyên tử nhường hay nhận electron."
+      ],
+      "answer": "B",
+      "explanation": "Phương án B là phương án phù hợp: Ion âm gọi là cation, ion dương gọi là anion. Kiến thức thuộc nội dung review trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-034",
+      "source_no": 34,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-05-040": {
+      "id": "SRC-05-040",
+      "prompt": "Phương trình nào sau đây biểu diễn không đúng sự hình thành ion?",
+      "choices": [
+        "Na → Na+ + e.",
+        "Cl + e → Cl-.",
+        "Mg → Mg2+ + 2e.",
+        "Al + 3e → Al3+."
+      ],
+      "answer": "D",
+      "explanation": "Phương trình Al + 3e⁻ → Al³⁺ sai vì nguyên tử Al phải nhường ba electron: Al → Al³⁺ + 3e⁻.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-040",
+      "source_no": 40,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-05-018": {
+      "id": "SRC-05-018",
+      "prompt": "Số cặp electron dùng chung trong phân tử CO2 là",
+      "choices": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "D",
+      "explanation": "Công thức O=C=O có hai liên kết đôi, mỗi liên kết gồm hai cặp electron chung, tổng 4 cặp.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-018",
+      "source_no": 18,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space",
+        "race"
+      ]
+    },
+    "SRC-05-043": {
+      "id": "SRC-05-043",
+      "prompt": "Nguyên tử X có 7 electron p.Nguyên tử Y có tổng số hạt mang điện nhiều hơn tổng số hạt mang điện của X là 8 hạt.Số electron trong phân tử hợp chất tạo thành giữa X và Y là",
+      "choices": [
+        "30.",
+        "76.",
+        "34.",
+        "64."
+      ],
+      "answer": "D",
+      "explanation": "X có tổng cộng 7 electron p nên X là Al (Z=13). Y có số hạt mang điện nhiều hơn X là 8: 2Z_Y = 2×13 + 8 ⇒ Z_Y=17 (Cl). Hợp chất AlCl₃ có 13 + 3×17 = 64 electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 4,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-043",
+      "source_no": 43,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-06-023": {
+      "id": "SRC-06-023",
+      "prompt": "Ion M3+ có tổng số hạt là 37 hạt và số hạt mang điện nhiều hơn số hạt không mang điện là 9. Số electrong có trong ion M3+ là",
+      "choices": [
+        "16.",
+        "13.",
+        "10.",
+        "19."
+      ],
+      "answer": "C",
+      "explanation": "Với ion M³⁺: p=Z, e=Z−3, n=N. Ta có 2Z+N−3=37 và 2Z−3−N=9; giải được Z=13, e=10.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 4,
+      "source": "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+      "origin_id": "06-023",
+      "source_no": 23,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "SRC-06-011": {
+      "id": "SRC-06-011",
+      "prompt": "Khi nguyên tử nhận electron sẽ tạo thành",
+      "choices": [
+        "phân tử.",
+        "ion.",
+        "cation.",
+        "anion."
+      ],
+      "answer": "D",
+      "explanation": "Nguyên tử nhận electron tạo ion mang điện tích âm (anion).",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+      "origin_id": "06-011",
+      "source_no": 11,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "space"
+      ]
+    },
+    "ION-001": {
+      "id": "ION-001",
+      "prompt": "Khi tạo ion Na⁺, nguyên tử Na đã thực hiện quá trình nào?",
+      "choices": [
+        "Nhận 1 electron",
+        "Nhường 1 electron",
+        "Nhận 2 electron",
+        "Nhường 2 electron"
+      ],
+      "answer": "B",
+      "explanation": "Na → Na⁺ + e⁻. Nguyên tử Na mất 1 electron nên mang điện tích +1.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-001",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-002": {
+      "id": "ION-002",
+      "prompt": "Nguyên tử magnesium tạo ion Mg²⁺ bằng cách nào?",
+      "choices": [
+        "Nhận 2 electron",
+        "Nhường 1 electron",
+        "Nhường 2 electron",
+        "Nhận 1 electron"
+      ],
+      "answer": "C",
+      "explanation": "Mg → Mg²⁺ + 2e⁻. Ion Mg²⁺ có 10 electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-002",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-003": {
+      "id": "ION-003",
+      "prompt": "Khi tạo anion O²⁻, nguyên tử oxygen đã làm gì?",
+      "choices": [
+        "Nhận 1 electron",
+        "Nhường 2 electron",
+        "Nhận 2 electron",
+        "Nhường 1 electron"
+      ],
+      "answer": "C",
+      "explanation": "O + 2e⁻ → O²⁻. Oxygen đạt cấu hình electron bền như Ne.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-003",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-004": {
+      "id": "ION-004",
+      "prompt": "Nguyên tử chlorine (Z = 17) tạo ion Cl⁻ qua quá trình nào?",
+      "choices": [
+        "Cl → Cl⁻ + e⁻",
+        "Cl + e⁻ → Cl⁻",
+        "Cl + 2e⁻ → Cl⁻",
+        "Cl → Cl⁻ + 2e⁻"
+      ],
+      "answer": "B",
+      "explanation": "Nguyên tử chlorine nhận thêm đúng một electron: Cl + e⁻ → Cl⁻.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-004",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-005": {
+      "id": "ION-005",
+      "prompt": "Nguyên tử calcium tạo ion Ca²⁺ cần nhường bao nhiêu electron?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": "Ca có 2 electron ở lớp ngoài cùng, khi tạo Ca²⁺ nhường đi 2 electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-005",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-006": {
+      "id": "ION-006",
+      "prompt": "Trong những hạt sau, đâu là một cation?",
+      "choices": [
+        "Cl⁻",
+        "O²⁻",
+        "Ca²⁺",
+        "S²⁻"
+      ],
+      "answer": "C",
+      "explanation": "Cation là ion mang điện dương; Ca²⁺ có điện tích +2.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-006",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-007": {
+      "id": "ION-007",
+      "prompt": "Trong những hạt sau, đâu là anion?",
+      "choices": [
+        "Na⁺",
+        "Mg²⁺",
+        "Al³⁺",
+        "F⁻"
+      ],
+      "answer": "D",
+      "explanation": "F⁻ là ion âm vì nguyên tử fluorine đã nhận 1 electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-007",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-008": {
+      "id": "ION-008",
+      "prompt": "Hợp chất NaCl được tạo bởi cặp ion nào?",
+      "choices": [
+        "Na²⁺ và Cl²⁻",
+        "Na⁺ và Cl⁻",
+        "Na⁻ và Cl⁺",
+        "Na⁺ và Cl²⁻"
+      ],
+      "answer": "B",
+      "explanation": "NaCl hình thành do lực hút tĩnh điện giữa Na⁺ và Cl⁻.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-008",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-009": {
+      "id": "ION-009",
+      "prompt": "Trong MgO, các ion cấu tạo mạng tinh thể là gì?",
+      "choices": [
+        "Mg⁺ và O⁻",
+        "Mg²⁻ và O²⁺",
+        "Mg²⁺ và O²⁻",
+        "Mg⁺ và O²⁻"
+      ],
+      "answer": "C",
+      "explanation": "Mg nhường 2e tạo Mg²⁺, O nhận 2e tạo O²⁻; tổng điện tích trung hòa.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-009",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-010": {
+      "id": "ION-010",
+      "prompt": "Ion Al³⁺ có số electron như nguyên tử khí hiếm nào?",
+      "choices": [
+        "Ar (18e)",
+        "Ne (10e)",
+        "He (2e)",
+        "Kr (36e)"
+      ],
+      "answer": "B",
+      "explanation": "Al có 13 electron; Al³⁺ còn 10 electron, giống cấu hình của Ne.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-010",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-011": {
+      "id": "ION-011",
+      "prompt": "Ghép Mg²⁺ và Cl⁻ thành hợp chất trung hòa điện, ta được công thức nào?",
+      "choices": [
+        "MgCl",
+        "Mg₂Cl",
+        "MgCl₂",
+        "Mg₂Cl₃"
+      ],
+      "answer": "C",
+      "explanation": "Một Mg²⁺ cần hai Cl⁻ để tổng điện tích bằng 0: MgCl₂.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-011",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-012": {
+      "id": "ION-012",
+      "prompt": "Ghép Ca²⁺ và F⁻, công thức hợp chất ion là gì?",
+      "choices": [
+        "CaF",
+        "CaF₂",
+        "Ca₂F",
+        "Ca₂F₃"
+      ],
+      "answer": "B",
+      "explanation": "Ca²⁺ kết hợp với 2F⁻: (+2)+2(-1)=0 nên công thức là CaF₂.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-012",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-013": {
+      "id": "ION-013",
+      "prompt": "Ghép K⁺ và O²⁻, công thức đúng là gì?",
+      "choices": [
+        "KO",
+        "KO₂",
+        "K₂O",
+        "K₂O₂"
+      ],
+      "answer": "C",
+      "explanation": "Hai cation K⁺ trung hòa một anion O²⁻, tạo K₂O.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-013",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-014": {
+      "id": "ION-014",
+      "prompt": "Ghép Al³⁺ và O²⁻, công thức hợp chất trung hòa là gì?",
+      "choices": [
+        "AlO",
+        "Al₂O₃",
+        "Al₃O₂",
+        "AlO₂"
+      ],
+      "answer": "B",
+      "explanation": "BCNN điện tích 3 và 2 là 6: cần 2Al³⁺ và 3O²⁻, được Al₂O₃.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-014",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-015": {
+      "id": "ION-015",
+      "prompt": "Ghép Mg²⁺ và N³⁻, công thức ion trung hòa nào đúng?",
+      "choices": [
+        "MgN",
+        "Mg₃N₂",
+        "Mg₂N₃",
+        "MgN₂"
+      ],
+      "answer": "B",
+      "explanation": "3Mg²⁺ có điện tích +6 và 2N³⁻ có điện tích −6, được Mg₃N₂.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 4,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-015",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-016": {
+      "id": "ION-016",
+      "prompt": "Ghép Na⁺ với ion sulfate SO₄²⁻, công thức nào đúng?",
+      "choices": [
+        "NaSO₄",
+        "Na₂SO₄",
+        "Na(SO₄)₂",
+        "Na₂SO₃"
+      ],
+      "answer": "B",
+      "explanation": "Tổng điện tích 2Na⁺ (+2) và SO₄²⁻ (−2) bằng 0 nên công thức Na₂SO₄. Bên trong SO₄²⁻ có liên kết cộng hóa trị.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "ION-016",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-017": {
+      "id": "ION-017",
+      "prompt": "Trong mạng tinh thể NaCl, ion Na⁺ có bao nhiêu ion Cl⁻ gần nhất?",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": "B",
+      "explanation": "Mỗi ion Na⁺ trong cấu trúc NaCl điển hình có 6 ion Cl⁻ gần nhất.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-017",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-018": {
+      "id": "ION-018",
+      "prompt": "Bản chất liên kết ion trong tinh thể là gì?",
+      "choices": [
+        "Góp chung các cặp electron",
+        "Lực hút tĩnh điện giữa các ion trái dấu",
+        "Liên kết giữa các electron tự do",
+        "Lực hút giữa các phân tử không phân cực"
+      ],
+      "answer": "B",
+      "explanation": "Liên kết ion là lực hút tĩnh điện giữa cation và anion có điện tích trái dấu.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-018",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-019": {
+      "id": "ION-019",
+      "prompt": "Tinh thể ion ở điều kiện thường thường có trạng thái nào?",
+      "choices": [
+        "Khí",
+        "Lỏng",
+        "Rắn",
+        "Plasma"
+      ],
+      "answer": "C",
+      "explanation": "Các ion hút nhau mạnh trong mạng tinh thể nên hợp chất ion thường là chất rắn ở điều kiện thường.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-019",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-020": {
+      "id": "ION-020",
+      "prompt": "Vì sao tinh thể NaCl rắn không dẫn điện đáng kể?",
+      "choices": [
+        "Không có điện tích",
+        "Các ion không chuyển động tự do",
+        "Tất cả ion biến thành nguyên tử",
+        "Các hạt đều là electron tự do"
+      ],
+      "answer": "B",
+      "explanation": "Trong trạng thái rắn, ion bị giữ ở các vị trí mạng, không có hạt tải điện dịch chuyển tự do.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-020",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-021": {
+      "id": "ION-021",
+      "prompt": "Khi NaCl nóng chảy, khả năng dẫn điện như thế nào?",
+      "choices": [
+        "Không dẫn vì không có electron",
+        "Có dẫn vì các ion có thể di chuyển",
+        "Chỉ dẫn khi có ánh sáng",
+        "Chỉ dẫn khi tạo liên kết cộng hóa trị"
+      ],
+      "answer": "B",
+      "explanation": "NaCl nóng chảy có các ion Na⁺, Cl⁻ di chuyển, nên dẫn điện.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-021",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-022": {
+      "id": "ION-022",
+      "prompt": "Chất nào sau đây có liên kết ion điển hình?",
+      "choices": [
+        "H₂O",
+        "Cl₂",
+        "KBr",
+        "CH₄"
+      ],
+      "answer": "C",
+      "explanation": "KBr gồm ion K⁺ và Br⁻, còn H₂O, Cl₂, CH₄ chủ yếu là cộng hóa trị.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "BÀI TEST SỐ 2 - SAU PHẦN 3 - ĐA(2).docx",
+      "origin_id": "ION-022",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-023": {
+      "id": "ION-023",
+      "prompt": "Nhận định nào thường đúng về hợp chất ion?",
+      "choices": [
+        "Nhiệt độ nóng chảy thấp",
+        "Thường có nhiệt độ nóng chảy cao",
+        "Luôn dẫn điện ở trạng thái rắn",
+        "Luôn là chất khí"
+      ],
+      "answer": "B",
+      "explanation": "Lực hút mạnh giữa các ion khiến nhiều hợp chất ion có nhiệt độ nóng chảy tương đối cao.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-023",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-024": {
+      "id": "ION-024",
+      "prompt": "Chất nào gồm cả liên kết ion và liên kết cộng hóa trị trong ion đa nguyên tử?",
+      "choices": [
+        "NaCl",
+        "Na₂SO₄",
+        "KBr",
+        "MgO"
+      ],
+      "answer": "B",
+      "explanation": "Na₂SO₄ có lực hút ion giữa Na⁺ và SO₄²⁻; các liên kết S–O trong SO₄²⁻ là cộng hóa trị.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "ION-024",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-025": {
+      "id": "ION-025",
+      "prompt": "Chọn phát biểu đúng về ion trong dung dịch NaCl:",
+      "choices": [
+        "Mọi ion kết tủa thành chất rắn",
+        "Có các ion Na⁺ và Cl⁻ linh động",
+        "NaCl phân li hoàn toàn thành nguyên tử Na và Cl",
+        "Ion Na⁺ luôn nhận electron của Cl⁻"
+      ],
+      "answer": "B",
+      "explanation": "Dung dịch NaCl có ion Na⁺ và Cl⁻ đã hydrat hóa và chuyển động trong nước.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-025",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-026": {
+      "id": "ION-026",
+      "prompt": "Vì sao công thức MgCl₂ chứ không phải MgCl?",
+      "choices": [
+        "Mg có hoá trị I",
+        "Cl mang điện tích +1",
+        "Một Mg²⁺ cần hai Cl⁻ để trung hòa điện tích",
+        "Mg và Cl có cùng điện tích"
+      ],
+      "answer": "C",
+      "explanation": "Điện tích ion trong một đơn vị công thức phải trung hòa: +2 + 2(−1) = 0.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "ION-026",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-027": {
+      "id": "ION-027",
+      "prompt": "Nguyên tử fluorine tạo F⁻ bằng cách nào?",
+      "choices": [
+        "Nhường 1 electron",
+        "Nhận 1 electron",
+        "Nhường 2 electron",
+        "Nhận 2 electron"
+      ],
+      "answer": "B",
+      "explanation": "F có 7 electron hóa trị, nhận 1 electron để tạo F⁻.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-027",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-028": {
+      "id": "ION-028",
+      "prompt": "Nguyên tử lithium có Z = 3 tạo Li⁺ bằng quá trình nào?",
+      "choices": [
+        "Li + e⁻ → Li⁺",
+        "Li → Li⁺ + e⁻",
+        "Li + 2e⁻ → Li⁺",
+        "Li → Li⁺ + 2e⁻"
+      ],
+      "answer": "B",
+      "explanation": "Li nhường một electron để tạo cation Li⁺, có cấu hình electron như He.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-028",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-029": {
+      "id": "ION-029",
+      "prompt": "Trong các ion sau, ion nào là ion đa nguyên tử mang điện dương?",
+      "choices": [
+        "NH₄⁺",
+        "Cl⁻",
+        "Ca²⁺",
+        "S²⁻"
+      ],
+      "answer": "A",
+      "explanation": "NH₄⁺ là ion ammonium, mang điện tích +1 và chứa 5 nguyên tử.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-029",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-030": {
+      "id": "ION-030",
+      "prompt": "Cặp hạt nào đều là anion?",
+      "choices": [
+        "Na⁺ và K⁺",
+        "Cl⁻ và O²⁻",
+        "Mg²⁺ và F⁻",
+        "Ca²⁺ và Cl⁻"
+      ],
+      "answer": "B",
+      "explanation": "Cl⁻ và O²⁻ đều là ion âm, hình thành do nguyên tử nhận electron.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-030",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-031": {
+      "id": "ION-031",
+      "prompt": "Ghép Ba²⁺ và Cl⁻ tạo hợp chất ion có công thức nào?",
+      "choices": [
+        "BaCl",
+        "Ba₂Cl₃",
+        "BaCl₂",
+        "Ba₃Cl"
+      ],
+      "answer": "C",
+      "explanation": "Một Ba²⁺ có điện tích +2, cần hai Cl⁻ để trung hòa: BaCl₂.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-031",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-032": {
+      "id": "ION-032",
+      "prompt": "Dung dịch nước của NaCl dẫn điện vì nguyên nhân nào?",
+      "choices": [
+        "Có các electron tự do như kim loại",
+        "Có các ion Na⁺ và Cl⁻ linh động",
+        "Có các nguyên tử Na tự do",
+        "Nước chuyển thành kim loại"
+      ],
+      "answer": "B",
+      "explanation": "NaCl tan trong nước tạo các ion Na⁺ và Cl⁻ có thể chuyển động.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-032",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-033": {
+      "id": "ION-033",
+      "prompt": "Hầu hết hợp chất ion có nhiệt độ nóng chảy tương đối cao vì sao?",
+      "choices": [
+        "Vì các ion hút nhau tĩnh điện mạnh",
+        "Vì phân tử luôn rất nhỏ",
+        "Vì mọi ion đều không mang điện",
+        "Vì có electron tự do"
+      ],
+      "answer": "A",
+      "explanation": "Lực hút tĩnh điện trong mạng tinh thể ion thường mạnh, cần nhiều năng lượng để phá vỡ cấu trúc.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-033",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-034": {
+      "id": "ION-034",
+      "prompt": "Hợp chất nào chủ yếu có liên kết cộng hóa trị giữa các nguyên tử?",
+      "choices": [
+        "NaCl",
+        "KBr",
+        "CO₂",
+        "CaF₂"
+      ],
+      "answer": "C",
+      "explanation": "Trong phân tử CO₂ có các liên kết cộng hóa trị C=O; ba hợp chất còn lại có liên kết ion điển hình.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-034",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "ION-035": {
+      "id": "ION-035",
+      "prompt": "Trong NH₄Cl, phát biểu nào đúng nhất?",
+      "choices": [
+        "Chỉ có liên kết kim loại",
+        "Có liên kết ion giữa NH₄⁺ và Cl⁻, và liên kết cộng hóa trị bên trong NH₄⁺",
+        "Chỉ có liên kết van der Waals",
+        "Không có ion"
+      ],
+      "answer": "B",
+      "explanation": "NH₄Cl là muối chứa ion NH₄⁺ và Cl⁻; trong NH₄⁺ có các liên kết N–H cộng hóa trị.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10",
+      "origin_id": "ION-035",
+      "source_no": null,
+      "status": "ready",
+      "source_type": "Lựa chọn từ tài liệu nguồn",
+      "tags": [
+        "factory"
+      ]
+    },
+    "SRC-01-028": {
+      "id": "SRC-01-028",
+      "prompt": "Theo quy tắc octet, khi hình thành liên kết hoá học, các nguyên tố có xu hướng nhường, nhận hoặc góp chung electron để đạt tới cấu hình electron bền vững giống như",
+      "choices": [
+        "kim loại kiềm gần kề.",
+        "kim loại kiềm thổ gần kề.",
+        "nguyên tử halogen gần kề.",
+        "nguyên tử khí hiếm gần kề."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: nguyên tử khí hiếm gần kề. Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-028",
+      "source_no": 28,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race"
+      ]
+    },
+    "SRC-06-008": {
+      "id": "SRC-06-008",
+      "prompt": "Trong phân tử nào sau đây có nguyên tử không tuân theo quy tắc octet?",
+      "choices": [
+        "H2O.",
+        "NH3.",
+        "HCl.",
+        "BF3."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: BF3. Kiến thức thuộc nội dung review trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+      "origin_id": "06-008",
+      "source_no": 8,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-06-005": {
+      "id": "SRC-06-005",
+      "prompt": "Nguyên tử của nguyên tố nào sau đây có xu hướng đạt cấu hình electron bền vững của khí hiếm argon khi tham gia hình thành liên kết hoá học?",
+      "choices": [
+        "Fluorine.",
+        "Oxygen.",
+        "Hydrogen.",
+        "Chlorine."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: Chlorine. Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+      "origin_id": "06-005",
+      "source_no": 5,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race"
+      ]
+    },
+    "SRC-02-029": {
+      "id": "SRC-02-029",
+      "prompt": "Cho Na (Z = 11), Mg (Z = 12), Al (Z = 13). Khi tham gia liên kết, các nguyên tử Na, Mg, Al có xu hướng tạo thành những ion nào?",
+      "choices": [
+        "Na+, Mg+, Al+",
+        "Na+, Mg2+, Al4+",
+        "Na2+, Mg2+, Al3+",
+        "Na+, Mg2+, Al3+"
+      ],
+      "answer": "D",
+      "explanation": "Na, Mg và Al lần lượt nhường 1, 2 và 3 electron tạo Na⁺, Mg²⁺, Al³⁺.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-029",
+      "source_no": 29,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race"
+      ]
+    },
+    "SRC-02-034": {
+      "id": "SRC-02-034",
+      "prompt": "Tính chất nào dưới đây đúng khi nói về hợp chất ion?",
+      "choices": [
+        "Hợp chất ion có nhiệt độ nóng chảy thấp.",
+        "Hợp chất ion tan tốt trong dung môi không phân cực.",
+        "Hợp chất ion có cấu trúc tinh thể.",
+        "Hợp chất ion dẫn điện ở trạng thái rắn."
+      ],
+      "answer": "C",
+      "explanation": "Phương án C là phương án phù hợp: Hợp chất ion có cấu trúc tinh thể. Kiến thức thuộc nội dung ion trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-034",
+      "source_no": 34,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-02-047": {
+      "id": "SRC-02-047",
+      "prompt": "Cặp nguyên tố nào sau đây có khả năng tạo thành liên kết ion trong hợp chất của chúng?",
+      "choices": [
+        "Nitrogen và oxygen.",
+        "Carbon và hydrogen.",
+        "Sulfur và oxygen.",
+        "Calcium và oxygen."
+      ],
+      "answer": "D",
+      "explanation": "Phương án D là phương án phù hợp: Calcium và oxygen. Kiến thức thuộc nội dung ion trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-047",
+      "source_no": 47,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race"
+      ]
+    },
+    "SRC-07-013": {
+      "id": "SRC-07-013",
+      "prompt": "Trong mạng tinh thể NaCl, xung quanh mỗi ion có bao nhiêu ion ngược dấu gần nhất?",
+      "choices": [
+        "2.",
+        "4.",
+        "6.",
+        "8."
+      ],
+      "answer": "C",
+      "explanation": "Mỗi ion trong mạng NaCl có sáu ion trái dấu gần nhất (số phối trí 6).",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "BÀI TEST SỐ 2 - SAU PHẦN 3 - ĐA(2).docx",
+      "origin_id": "07-013",
+      "source_no": 13,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-05-021": {
+      "id": "SRC-05-021",
+      "prompt": "Dãy hợp chất nào thuộc loại hợp chất ion (liên kết ion)?",
+      "choices": [
+        "Na2S, LiCl, MgO.",
+        "HCl, Na2S, LiCl.",
+        "HF, Na2S, MgO.",
+        "Na2S, MgO, PCl5."
+      ],
+      "answer": "A",
+      "explanation": "Na₂S, LiCl, MgO là các hợp chất ion điển hình.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-021",
+      "source_no": 21,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-023": {
+      "id": "SRC-03-023",
+      "prompt": "Chất nào sau đây không có liên kết cộng hoá trị phân cực?",
+      "choices": [
+        "O2.",
+        "CO2.",
+        "NH3.",
+        "HCl."
+      ],
+      "answer": "A",
+      "explanation": "O₂ gồm hai nguyên tử oxygen giống nhau; liên kết O=O không phân cực.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-023",
+      "source_no": 23,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-028": {
+      "id": "SRC-03-028",
+      "prompt": "Liên kết nào trong các liên kết sau là phân cực nhất?",
+      "choices": [
+        "C-H.",
+        "C-F.",
+        "C-Cl.",
+        "C-Br."
+      ],
+      "answer": "B",
+      "explanation": "Hiệu độ âm điện C–F lớn nhất trong bốn liên kết, nên phân cực mạnh nhất.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-028",
+      "source_no": 28,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-029": {
+      "id": "SRC-03-029",
+      "prompt": "Hợp chất nào sau đây chứa cả liên kết cộng hoá trị và liên kết ion?",
+      "choices": [
+        "CH2O.",
+        "CH4.",
+        "Na2O.",
+        "KOH."
+      ],
+      "answer": "D",
+      "explanation": "KOH chứa liên kết ion giữa K⁺ và OH⁻, đồng thời liên kết cộng hóa trị O–H trong OH⁻.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-029",
+      "source_no": 29,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-046-2d9521f5": {
+      "id": "SRC-03-046-2d9521f5",
+      "prompt": "Liên kết cộng hoá trị thường được hình thành giữa",
+      "choices": [
+        "các nguyên tử nguyên tố kim loại với nhau.",
+        "các nguyên tử nguyên tố phi kim với nhau.",
+        "các nguyên tử nguyên tố kim loại với các nguyên tử nguyên tố phi kim.",
+        "các nguyên tử khí hiếm với nhau."
+      ],
+      "answer": "B",
+      "explanation": "Phương án B là phương án phù hợp: các nguyên tử nguyên tố phi kim với nhau. Kiến thức thuộc nội dung covalent trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 1,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-046",
+      "source_no": 46,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "space"
+      ]
+    },
+    "SRC-03-047": {
+      "id": "SRC-03-047",
+      "prompt": "Số lượng cặp electron dùng chung trong các phân tử H2, O2, N2, F2 lần lượt là",
+      "choices": [
+        "1, 2, 3, 4.",
+        "1, 2, 3, 1.",
+        "2, 2, 2, 2.",
+        "1, 2, 2, 1."
+      ],
+      "answer": "B",
+      "explanation": "H₂, O₂, N₂, F₂ lần lượt có 1, 2, 3, 1 cặp electron chung.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-047",
+      "source_no": 47,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-048": {
+      "id": "SRC-03-048",
+      "prompt": "Trong phân tử HF, số cặp electron dùng chung và cặp electron hoá trị riêng của nguyên tử F lần lượt là",
+      "choices": [
+        "1 và 3.",
+        "2 và 2.",
+        "3 và 1.",
+        "1 và 4."
+      ],
+      "answer": "A",
+      "explanation": "Liên kết H–F có 1 cặp electron chung; nguyên tử F còn 3 cặp electron riêng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-048",
+      "source_no": 48,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-036": {
+      "id": "SRC-03-036",
+      "prompt": "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital p-p?",
+      "choices": [
+        "H2",
+        "Cl2",
+        "NH3",
+        "HCl"
+      ],
+      "answer": "B",
+      "explanation": "Cl₂ có liên kết σ do sự xen phủ trực diện của hai orbital p.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-036",
+      "source_no": 36,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-037": {
+      "id": "SRC-03-037",
+      "prompt": "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital s-s?",
+      "choices": [
+        "H2",
+        "Cl2",
+        "NH3",
+        "HCl"
+      ],
+      "answer": "A",
+      "explanation": "H₂ có liên kết σ do sự xen phủ trực diện giữa hai orbital 1s.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-037",
+      "source_no": 37,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-038": {
+      "id": "SRC-03-038",
+      "prompt": "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital s-p?",
+      "choices": [
+        "H2.",
+        "Cl2.",
+        "NH3.",
+        "O2."
+      ],
+      "answer": "C",
+      "explanation": "Phương án C là phương án phù hợp: NH3. Kiến thức thuộc nội dung covalent trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-038",
+      "source_no": 38,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race"
+      ]
+    },
+    "SRC-03-040": {
+      "id": "SRC-03-040",
+      "prompt": "Số liên kết σ và π có trong phân tử C2H2 lần lượt là",
+      "choices": [
+        "2 và 3.",
+        "3 và 1.",
+        "2 và 2.",
+        "3 và 2"
+      ],
+      "answer": "D",
+      "explanation": "Trong HC≡CH có 2 liên kết C–H (σ), liên kết ba C≡C gồm 1σ và 2π. Tổng cộng 3σ và 2π.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-040",
+      "source_no": 40,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-03-050": {
+      "id": "SRC-03-050",
+      "prompt": "Dựa vào hiệu độ âm điện giữa hai nguyên tố, cho biết liên kết trong phân tử nào sau đây là phân cực nhất.",
+      "choices": [
+        "HF.",
+        "HCl.",
+        "HBr.",
+        "HI."
+      ],
+      "answer": "A",
+      "explanation": "Trong dãy HX với X là halogen, chênh lệch độ âm điện H–F lớn nhất, nên liên kết H–F phân cực mạnh nhất.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "origin_id": "03-050",
+      "source_no": 50,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-07-019": {
+      "id": "SRC-07-019",
+      "prompt": "Liên kết hoá học trong phân tử nào sau đây được hình thành bởi sự xen phủ s – p?",
+      "choices": [
+        "Br2.",
+        "Cl2.",
+        "N2.",
+        "HCl."
+      ],
+      "answer": "D",
+      "explanation": "Trong HCl, orbital 1s của H xen phủ trực diện với orbital 3p của Cl tạo liên kết σ.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "BÀI TEST SỐ 2 - SAU PHẦN 3 - ĐA(2).docx",
+      "origin_id": "07-019",
+      "source_no": 19,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race"
+      ]
+    },
+    "SRC-05-023": {
+      "id": "SRC-05-023",
+      "prompt": "Dãy các chất nào sau đây mà phân tử phân cực?",
+      "choices": [
+        "CO2, HF, NH3.",
+        "HCl, H2O, SO2.",
+        "NH3, CO2, SO2.",
+        "Cl2, SO2, CH4."
+      ],
+      "answer": "B",
+      "explanation": "HCl, H₂O và SO₂ là các phân tử phân cực. CO₂ có hình dạng thẳng đối xứng nên không phân cực; Cl₂ cũng không phân cực.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-023",
+      "source_no": 23,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-05-046": {
+      "id": "SRC-05-046",
+      "prompt": "Mức độ phân cực của liên kết hoá học trong các phân tử được sắp xếp theo thứ tự giảm dần từ trái sang phải là",
+      "choices": [
+        "HCl, HBr, HI.",
+        "HI, HBr, HCl.",
+        "HI, HCl, HBr.",
+        "HBr, HI, HCl."
+      ],
+      "answer": "A",
+      "explanation": "Hiệu độ âm điện H–Cl lớn hơn H–Br và H–I; độ phân cực giảm HCl > HBr > HI.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-046",
+      "source_no": 46,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-04-030": {
+      "id": "SRC-04-030",
+      "prompt": "Cho các chất sau: F2, Cl2, Br2, I2. Chất có nhiệt độ sôi cao nhất là",
+      "choices": [
+        "F2.",
+        "Cl2.",
+        "Br2.",
+        "I2."
+      ],
+      "answer": "D",
+      "explanation": "I₂ có đám mây electron lớn, lực London mạnh nên nhiệt độ sôi cao nhất trong các halogen nêu ra.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-030",
+      "source_no": 30,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-08-019": {
+      "id": "SRC-08-019",
+      "prompt": "Vì sao HF có nhiệt độ sôi cao hơn hẳn so với HCl, HBr và HI?",
+      "choices": [
+        "HF có phân tử khối lớn nhất.",
+        "HF có liên kết hydrogen.",
+        "HF có tương tác van der Waals lớn nhất.",
+        "HF là hợp chất phân cực nhất."
+      ],
+      "answer": "B",
+      "explanation": "HF hình thành liên kết hydrogen mạnh, khiến nhiệt độ sôi cao bất thường so với HCl, HBr, HI.",
+      "hint": "Nhớ lại kiến thức trọng tâm và kiểm tra từng phương án.",
+      "level": 2,
+      "source": "BÀI TEST SỐ 3 - SAU PHẦN 4 - ĐA(2).docx",
+      "origin_id": "08-019",
+      "source_no": 19,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "race",
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-027": {
+      "id": "SRC-01-027",
+      "prompt": "Cấu hình electron của ion nào sau đây không giống cấu hình của khí hiếm?",
+      "choices": [
+        "Cl⁻.",
+        "Mg²⁺.",
+        "S²⁻.",
+        "Fe³⁺."
+      ],
+      "answer": "D",
+      "explanation": "Cl⁻ có 18 electron như Ar; Mg²⁺ có 10 electron như Ne; S²⁻ có 18 electron như Ar. Fe³⁺ có cấu hình [Ar]3d⁵, không giống khí hiếm.",
+      "hint": "So sánh cấu hình của mỗi ion với He, Ne, Ar hoặc Kr.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-027",
+      "source_no": 27,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-029": {
+      "id": "SRC-01-029",
+      "prompt": "Khi hình thành liên kết hoá học, nguyên tử có số hiệu nào sau đây có xu hướng nhận thêm 2 electron để đạt cấu hình electron bền vững theo quy tắc octet?",
+      "choices": [
+        "Z = 8.",
+        "Z = 9.",
+        "Z = 11.",
+        "Z = 10."
+      ],
+      "answer": "A",
+      "explanation": "Phương án A là phương án phù hợp: Z = 8. Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Nguyên tử có 6 electron lớp ngoài cùng có thể nhận hai electron.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-029",
+      "source_no": 29,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-030": {
+      "id": "SRC-01-030",
+      "prompt": "Trong sự hình thành phân tử lithium fluoride (LiF), ion lithium và ion fluoride đã lần lượt đạt được cấu hình electron bền của các khí hiếm nào sau đây?",
+      "choices": [
+        "Helium và neon.",
+        "Helium và argon.",
+        "Neon và argon.",
+        "Cùng là neon."
+      ],
+      "answer": "A",
+      "explanation": "Li⁺ có 2 electron giống He; F⁻ có 10 electron giống Ne.",
+      "hint": "Đếm số electron của Li⁺ và F⁻ sau khi hình thành ion.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-030",
+      "source_no": 30,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-01-037": {
+      "id": "SRC-01-037",
+      "prompt": "Theo quy tắc octet, khi hình thành liên kết hóa học các nguyên tử có xu hướng nhường, nhận hoặc góp chung electron để đạt tới cấu hình electron bền vững giống như",
+      "choices": [
+        "kim loại kiềm gần kề.",
+        "kim loại kiềm thổ gần kề.",
+        "nguyên tử halogen gần kề.",
+        "nguyên tử khí hiếm gần kề."
+      ],
+      "answer": "D",
+      "explanation": "Theo quy tắc octet, nguyên tử có xu hướng nhường, nhận hoặc góp chung electron để đạt cấu hình bền như khí hiếm (thường 8 electron ngoài cùng; hydrogen theo quy tắc duet).",
+      "hint": "Nhớ quy tắc octet nói tới cấu hình bền của loại nguyên tử nào.",
+      "level": 2,
+      "source": "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+      "origin_id": "01-037",
+      "source_no": 37,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-08-001-8ad515ee": {
+      "id": "SRC-08-001-8ad515ee",
+      "prompt": "Để đạt quy tắc octet, nguyên tử của nguyên tố chlorine (Z = 17) phải nhận thêm",
+      "choices": [
+        "2 electron.",
+        "3 electron.",
+        "1 electron.",
+        "4 electron"
+      ],
+      "answer": "C",
+      "explanation": "Phương án C là phương án phù hợp: 1 electron. Kiến thức thuộc nội dung octet trong Chuyên đề 3. Đối chiếu lại định nghĩa và ví dụ ở bài học tương ứng.",
+      "hint": "Chlorine là halogen (nhóm VIIA), có bảy electron lớp ngoài cùng.",
+      "level": 1,
+      "source": "BÀI TEST SỐ 3 - SAU PHẦN 4 - ĐA(2).docx",
+      "origin_id": "08-001",
+      "source_no": 1,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle",
+        "race"
+      ]
+    },
+    "SRC-05-050-7eb6df00": {
+      "id": "SRC-05-050-7eb6df00",
+      "prompt": "Quy tắc octet không áp dụng trực tiếp cho trường hợp phân tử nào sau đây?",
+      "choices": [
+        "H₂S.",
+        "PCl5.",
+        "SiO2.",
+        "Br2."
+      ],
+      "answer": "B",
+      "explanation": "Trong PCl₅, phosphorus thường được mô tả có năm cặp electron liên kết quanh P (mở rộng octet); H₂S và Br₂ có dạng phù hợp với cách đếm octet.",
+      "hint": "Kiểm tra số electron quanh nguyên tử trung tâm của từng phân tử.",
+      "level": 2,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-050",
+      "source_no": 50,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle",
+        "race"
+      ]
+    },
+    "SRC-02-018-e1376203": {
+      "id": "SRC-02-018-e1376203",
+      "prompt": "Nguyên tử X có cấu hình electron 1s²2s²2p⁶3s². Khi tạo liên kết ion, X có xu hướng tạo ion nào?",
+      "choices": [
+        "cation X²⁺.",
+        "anion X²⁻.",
+        "anion X²⁺.",
+        "anion X⁶⁻."
+      ],
+      "answer": "A",
+      "explanation": "X có hai electron 3s ở ngoài cùng, dễ nhường hai electron, tạo cation X²⁺.",
+      "hint": "Nhìn phân lớp 3s²: đây là nguyên tử nhóm IIA.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-018",
+      "source_no": 18,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle",
+        "space"
+      ]
+    },
+    "SRC-02-028": {
+      "id": "SRC-02-028",
+      "prompt": "Khi tạo anion oxide từ nguyên tử oxygen (6 electron hóa trị), oxygen có xu hướng",
+      "choices": [
+        "nhận thêm 1 electron.",
+        "nhường đi 2 electron.",
+        "nhận thêm 2 electron.",
+        "nhường đi 6 electron"
+      ],
+      "answer": "C",
+      "explanation": "Oxygen nhận thêm 2 electron để tạo O²⁻, có 8 electron ở lớp ngoài cùng.",
+      "hint": "Oxygen có sáu electron lớp ngoài cùng; xét quá trình hình thành oxide.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-028",
+      "source_no": 28,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-02-031": {
+      "id": "SRC-02-031",
+      "prompt": "X có cấu hình electron 1s²2s²2p⁶3s²; Y có cấu hình electron 1s²2s²2p⁵. Hợp chất điển hình tạo bởi X và Y có liên kết gì?",
+      "choices": [
+        "Cho – nhận",
+        "Kim loại",
+        "Cộng hóa trị",
+        "ion"
+      ],
+      "answer": "D",
+      "explanation": "X thuộc nhóm IIA dễ tạo X²⁺; Y là halogen dễ tạo Y⁻; hai ion trái dấu hút nhau tạo liên kết ion.",
+      "hint": "X có 3s²; Y có 3s²3p⁵. Xét tính kim loại – phi kim.",
+      "level": 2,
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "origin_id": "02-031",
+      "source_no": 31,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-06-013": {
+      "id": "SRC-06-013",
+      "prompt": "Hợp chất ion thường có đặc điểm nào sau đây?",
+      "choices": [
+        "Nhiệt độ nóng chảy và nhiệt độ sôi cao.",
+        "Dễ tan trong dung môi hữu cơ.",
+        "Dẫn điện ở trạng thái rắn.",
+        "Khó tan trong nước."
+      ],
+      "answer": "A",
+      "explanation": "Các hợp chất ion điển hình thường là chất rắn có nhiệt độ nóng chảy cao.",
+      "hint": "Trong tinh thể ion, các ion gắn chặt bởi lực hút tĩnh điện.",
+      "level": 1,
+      "source": "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+      "origin_id": "06-013",
+      "source_no": 13,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-07-012": {
+      "id": "SRC-07-012",
+      "prompt": "Cho hai nguyên tố X (Z = 19) và Y (Z = 17). Công thức hợp chất và loại liên kết phù hợp là",
+      "choices": [
+        "XY, liên kết ion.",
+        "X₂Y, liên kết ion.",
+        "XY, liên kết cộng hóa trị phân cực.",
+        "XY₂, liên kết cộng hóa trị phân cực."
+      ],
+      "answer": "A",
+      "explanation": "X là K tạo K⁺, Y là Cl tạo Cl⁻; hợp chất có tỉ lệ 1:1 và liên kết ion.",
+      "hint": "Z = 19 thuộc nhóm IA, Z = 17 thuộc nhóm VIIA.",
+      "level": 1,
+      "source": "BÀI TEST SỐ 2 - SAU PHẦN 3 - ĐA(2).docx",
+      "origin_id": "07-012",
+      "source_no": 12,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-05-022-c29f1a9c": {
+      "id": "SRC-05-022-c29f1a9c",
+      "prompt": "Dãy chất nào sau đây chỉ gồm các phân tử không phân cực?",
+      "choices": [
+        "HBr,CO2,CH4.",
+        "Cl2,CO2,C2H2.",
+        "NH3,Br2,C2H4.",
+        "HCl,C2H2,Br2."
+      ],
+      "answer": "B",
+      "explanation": "Cl₂ có liên kết không phân cực; CO₂ có cấu trúc thẳng đối xứng; C₂H₂ có dạng tuyến tính đối xứng nên đều không phân cực.",
+      "hint": "Phân tử không phân cực khi các moment liên kết triệt tiêu hoặc liên kết không phân cực.",
+      "level": 1,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-022",
+      "source_no": 22,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle",
+        "race"
+      ]
+    },
+    "SRC-05-030-483b81f9": {
+      "id": "SRC-05-030-483b81f9",
+      "prompt": "Tổng số các phân tử có cực trong số các phân tử sau: Cl2, O2, CCl4, CO2 và SO2 là bao nhiêu?",
+      "choices": [
+        "1.",
+        "2.",
+        "4.",
+        "3."
+      ],
+      "answer": "A",
+      "explanation": "Cl₂, O₂ không phân cực; CCl₄ và CO₂ đối xứng nên không phân cực; SO₂ có dạng góc nên phân cực. Chỉ 1 phân tử.",
+      "hint": "Cl₂ và O₂ là đơn chất; CCl₄, CO₂ đối xứng; SO₂ có hình dạng góc.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-030",
+      "source_no": 30,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle",
+        "space"
+      ]
+    },
+    "SRC-05-047": {
+      "id": "SRC-05-047",
+      "prompt": "Cho độ âm điện của các nguyên tố sau:Cl 3,16; N 3,04; H 2,2; S 2,58.Trong các chất NCl3 (1); HCl (2); SCl2 (3); NH3 (4).Sự phân cực liên kết được sắp sếp theo chiều tăng dần là",
+      "choices": [
+        "(1)<(3)<(4)<(2).",
+        "(3)<(4)<(2)<(1).",
+        "(3)<(4)<(1)<(2).",
+        "(1)<(4)<(3)<(2)."
+      ],
+      "answer": "A",
+      "explanation": "Độ chênh lệch âm điện: N–Cl = 0,12; S–Cl = 0,58; N–H = 0,84; H–Cl = 0,96. Thứ tự tăng dần: (1) < (3) < (4) < (2).",
+      "hint": "Tính |Δχ| cho mỗi liên kết và sắp xếp theo trị số tăng dần.",
+      "level": 3,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-047",
+      "source_no": 47,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-05-056": {
+      "id": "SRC-05-056",
+      "prompt": "Cho N₂, H₂, NH₃, NaCl, HCl, H₂O. Có bao nhiêu chất mà phân tử chỉ chứa liên kết cộng hóa trị không phân cực?",
+      "choices": [
+        "2.",
+        "4.",
+        "5.",
+        "3."
+      ],
+      "answer": "A",
+      "explanation": "Chỉ N₂ và H₂ có liên kết giữa hai nguyên tử cùng nguyên tố; NH₃, HCl, H₂O có liên kết phân cực, NaCl là hợp chất ion.",
+      "hint": "Chỉ đếm phân tử chứa hoàn toàn liên kết giữa hai nguyên tử cùng nguyên tố.",
+      "level": 2,
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "origin_id": "05-056",
+      "source_no": 56,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-04-037": {
+      "id": "SRC-04-037",
+      "prompt": "Tương tác van der Waals xuất hiện là do sự hình thành các lưỡng cực tạm thời cũng như các lưỡng cực cảm ứng. Các lưỡng cực tạm thời xuất hiện là do sự chuyển động của",
+      "choices": [
+        "các nguyên tử trong phân tử.",
+        "các electron trong phân tử.",
+        "các proton trong hạt nhân.",
+        "các neutron và proton trong hạt nhân."
+      ],
+      "answer": "B",
+      "explanation": "Lực London liên quan đến sự phân bố electron biến đổi liên tục, tạo ra lưỡng cực tức thời và gây cảm ứng lưỡng cực ở các hạt lân cận.",
+      "hint": "Lưỡng cực tức thời do sự dao động phân bố electron tạo ra.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-037",
+      "source_no": 37,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-04-040": {
+      "id": "SRC-04-040",
+      "prompt": "Cho các phân tử: H2O, NH3, HF, H2S, CO2, HCl. Số phân tử có thể tạo liên kết hydrogen với phân tử cùng loại là",
+      "choices": [
+        "3.",
+        "4.",
+        "5.",
+        "6."
+      ],
+      "answer": "A",
+      "explanation": "H₂O, NH₃ và HF có thể tạo liên kết hydrogen rõ rệt giữa các phân tử cùng loại; ba chất.",
+      "hint": "Xét H₂O, NH₃ và HF trước, rồi kiểm tra các chất còn lại.",
+      "level": 2,
+      "source": "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+      "origin_id": "04-040",
+      "source_no": 40,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    },
+    "SRC-08-012": {
+      "id": "SRC-08-012",
+      "prompt": "Dãy chất nào sau đây được sắp xếp theo chiều có nhiệt độ sôi tăng dần?",
+      "choices": [
+        "CH4 < H2S < H2O < CH3OH.",
+        "CH4 < H2S < CH3OH < H2O.",
+        "H2S < CH3OH < CH4 < H2O.",
+        "H2O < CH3OH < H2S < CH4."
+      ],
+      "answer": "B",
+      "explanation": "Thứ tự nhiệt độ sôi: CH₄ (−161,5 °C) < H₂S (−60 °C) < CH₃OH (64,7 °C) < H₂O (100 °C). Methanol và nước tạo liên kết hydrogen.",
+      "hint": "So sánh tương tác giữa các phân tử và nhiệt độ sôi thường gặp của CH₄, H₂S, methanol, nước.",
+      "level": 2,
+      "source": "BÀI TEST SỐ 3 - SAU PHẦN 4 - ĐA(2).docx",
+      "origin_id": "08-012",
+      "source_no": 12,
+      "status": "ready",
+      "source_type": "trich_tu_ngan_hang_nguon",
+      "tags": [
+        "detective",
+        "castle"
+      ]
+    }
+  },
+  "version": "2026-11-29"
+}
