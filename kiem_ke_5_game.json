@@ -1,0 +1,176 @@
+{
+  "source_files": [
+    "3.1. LIÊN KẾT HÓA HỌC - PHẦN 1 - GIẢI.docx",
+    "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+    "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+    "3.4. LIÊN KẾT HÓA HỌC - PHẦN 4 - GIẢI(1).docx",
+    "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+    "BÀI TEST SỐ 1 - SAU PHẦN 2 - ĐA(2).docx",
+    "BÀI TEST SỐ 2 - SAU PHẦN 3 - ĐA(2).docx",
+    "BÀI TEST SỐ 3 - SAU PHẦN 4 - ĐA(2).docx",
+    "Kiến thức mở rộng trên cơ sở Chuyên đề 3 – Liên kết hóa học, Hóa học 10"
+  ],
+  "available_source_docx": 8,
+  "archived_original_questions": 340,
+  "extracted_mcq_previous_count": 249,
+  "approved_practice_previous_count": 166,
+  "game_question_references": {
+    "space": 50,
+    "factory": 35,
+    "race": 45,
+    "detective": 50,
+    "castle": 50
+  },
+  "shared_distinct_records": 124,
+  "issues": [
+    {
+      "origin": "SRC-03-046",
+      "fromGame": "race",
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Liên kết cộng hoá trị thường được hình thành giữa",
+      "next": "Liên kết cộng hoá trị thường được hình thành giữa"
+    },
+    {
+      "origin": "SRC-08-001",
+      "fromGame": "detective",
+      "source": "BÀI TEST SỐ 3 - SAU PHẦN 4 - ĐA(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Để đạt quy tắc octet, nguyên tử của nguyên tố chlorine (Z = 17) phải nhận thêm",
+      "next": "Để đạt quy tắc octet, nguyên tử của nguyên tố chlorine (Z = 17) phải nhận thêm"
+    },
+    {
+      "origin": "SRC-05-050",
+      "fromGame": "detective",
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Quy tắc octet không đúng với trường hợp phân tử chất nào sau đây?",
+      "next": "Quy tắc octet không áp dụng trực tiếp cho trường hợp phân tử nào sau đây?"
+    },
+    {
+      "origin": "SRC-02-018",
+      "fromGame": "detective",
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Một nguyên tử X có cấu hình electron là 1s22s22p63s2.Khi hình thành liên kết ion,nguyên tử X tạo thành:",
+      "next": "Nguyên tử X có cấu hình electron 1s²2s²2p⁶3s². Khi tạo liên kết ion, X có xu hướng tạo ion nào?"
+    },
+    {
+      "origin": "SRC-03-047",
+      "fromGame": "detective",
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Số lượng cặp electron dùng chung trong các phân tử H2, O2, N2, F2 lần lượt là",
+      "next": "Số lượng cặp electron dùng chung trong các phân tử H2, O2, N2, F2 lần lượt là"
+    },
+    {
+      "origin": "SRC-05-022",
+      "fromGame": "detective",
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Dãy chất nào sau đây gồm các phân tử không phân cực?",
+      "next": "Dãy chất nào sau đây chỉ gồm các phân tử không phân cực?"
+    },
+    {
+      "origin": "SRC-05-030",
+      "fromGame": "detective",
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Tổng số các phân tử có cực trong số các phân tử sau: Cl2, O2, CCl4, CO2 và SO2 là bao nhiêu?",
+      "next": "Tổng số các phân tử có cực trong số các phân tử sau: Cl2, O2, CCl4, CO2 và SO2 là bao nhiêu?"
+    },
+    {
+      "origin": "SRC-08-001",
+      "fromGame": "castle",
+      "source": "BÀI TEST SỐ 3 - SAU PHẦN 4 - ĐA(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Để đạt quy tắc octet, nguyên tử của nguyên tố chlorine (Z = 17) phải nhận thêm",
+      "next": "Để đạt quy tắc octet, nguyên tử của nguyên tố chlorine (Z = 17) phải nhận thêm"
+    },
+    {
+      "origin": "SRC-05-050",
+      "fromGame": "castle",
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Quy tắc octet không đúng với trường hợp phân tử chất nào sau đây?",
+      "next": "Quy tắc octet không áp dụng trực tiếp cho trường hợp phân tử nào sau đây?"
+    },
+    {
+      "origin": "SRC-02-018",
+      "fromGame": "castle",
+      "source": "3.2. LIÊN KẾT HÓA HỌC - PHẦN 2 - GIẢI.docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Một nguyên tử X có cấu hình electron là 1s22s22p63s2.Khi hình thành liên kết ion,nguyên tử X tạo thành:",
+      "next": "Nguyên tử X có cấu hình electron 1s²2s²2p⁶3s². Khi tạo liên kết ion, X có xu hướng tạo ion nào?"
+    },
+    {
+      "origin": "SRC-03-047",
+      "fromGame": "castle",
+      "source": "3.3. LIÊN KẾT HÓA HỌC - PHẦN 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Số lượng cặp electron dùng chung trong các phân tử H2, O2, N2, F2 lần lượt là",
+      "next": "Số lượng cặp electron dùng chung trong các phân tử H2, O2, N2, F2 lần lượt là"
+    },
+    {
+      "origin": "SRC-05-022",
+      "fromGame": "castle",
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Dãy chất nào sau đây gồm các phân tử không phân cực?",
+      "next": "Dãy chất nào sau đây chỉ gồm các phân tử không phân cực?"
+    },
+    {
+      "origin": "SRC-05-030",
+      "fromGame": "castle",
+      "source": "3.5. LKHH PHẦN 5 - ÔN TẬP CHƯƠNG 3 - GIẢI(2).docx",
+      "issue": "Biến thể nội dung/phương án/đáp án",
+      "first": "Tổng số các phân tử có cực trong số các phân tử sau: Cl2, O2, CCl4, CO2 và SO2 là bao nhiêu?",
+      "next": "Tổng số các phân tử có cực trong số các phân tử sau: Cl2, O2, CCl4, CO2 và SO2 là bao nhiêu?"
+    }
+  ],
+  "resolved_equivalent_versions": [
+    {
+      "origin_id": "02-018",
+      "kept": "SRC-02-018-e1376203",
+      "archived_variant": "SRC-02-018",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    },
+    {
+      "origin_id": "03-046",
+      "kept": "SRC-03-046-2d9521f5",
+      "archived_variant": "SRC-03-046",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    },
+    {
+      "origin_id": "03-047",
+      "kept": "SRC-03-047",
+      "archived_variant": "SRC-03-047-b86c1c77",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    },
+    {
+      "origin_id": "05-022",
+      "kept": "SRC-05-022-c29f1a9c",
+      "archived_variant": "SRC-05-022",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    },
+    {
+      "origin_id": "05-030",
+      "kept": "SRC-05-030-483b81f9",
+      "archived_variant": "SRC-05-030",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    },
+    {
+      "origin_id": "05-050",
+      "kept": "SRC-05-050-7eb6df00",
+      "archived_variant": "SRC-05-050",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    },
+    {
+      "origin_id": "08-001",
+      "kept": "SRC-08-001-8ad515ee",
+      "archived_variant": "SRC-08-001",
+      "reason": "Equivalent concept and identical answer; standardized OCR/wording/distractor."
+    }
+  ],
+  "note": "Một số câu dùng nhiều trò chơi; cùng bản ghi ID được sử dụng chung. Các phiên bản có nội dung/đáp án khác nhau giữ thành mục tách biệt và đánh dấu đối chiếu."
+}
