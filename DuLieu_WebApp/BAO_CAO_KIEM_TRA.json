@@ -1,0 +1,77 @@
+{
+  "product": "WebApp Hóa học 10 – Chuyên đề 3 – 5 trò chơi + 3 đề Word",
+  "files": {
+    "entrypoint": "index.html",
+    "all_remaining_files_in": "DuLieu_WebApp/"
+  },
+  "structure": "one root index and exactly one flat supporting folder",
+  "source_exams": [
+    {
+      "id": "DE1",
+      "source": "CHUONG 3 HOA 10 - DE 1(2).docx",
+      "duration_minutes": 50,
+      "mcq": 18,
+      "true_false_questions": 4,
+      "true_false_statements": 16,
+      "short": 6,
+      "question_count": 28,
+      "items_requiring_source_note": [
+        {
+          "id": "DE1-I-15B",
+          "notes": [
+            "Câu nằm xen trong lời giải câu trước và không được đánh số ở bản gốc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE2",
+      "source": "CHUONG 3 HOA 10 - DE 2(2).docx",
+      "duration_minutes": 50,
+      "mcq": 18,
+      "true_false_questions": 4,
+      "true_false_statements": 16,
+      "short": 6,
+      "question_count": 28,
+      "items_requiring_source_note": []
+    },
+    {
+      "id": "DE3",
+      "source": "CHUONG 3 HOA 10 - DE 3(2).docx",
+      "duration_minutes": 50,
+      "mcq": 18,
+      "true_false_questions": 4,
+      "true_false_statements": 16,
+      "short": 6,
+      "question_count": 28,
+      "items_requiring_source_note": []
+    }
+  ],
+  "total_questions": 84,
+  "total_mcq": 54,
+  "total_true_false_questions": 12,
+  "total_true_false_statements": 48,
+  "total_short": 18,
+  "chemical_figures_unique_rasterized": 274,
+  "image_conversion": "WMF/EMF/JPEG/PNG media converted to PNG and embedded as data URIs in one JS bank file",
+  "scoring": "Each of 18 MCQ, 16 true/false statements and 6 short answers earns 0.25 points; 10 points total. This is a practice scoring model, not a claimed official scoring matrix.",
+  "test_results": {
+    "javascript_parse": "PASS using node --check",
+    "browser_desktop": "PASS Chromium 1366x900 via set_content inline script (admin blocks file:// navigation)",
+    "browser_mobile": "PASS Chromium 390x844 via set_content inline script",
+    "browser_checks": "Exam hub 3; profile; choose answer; four TF statements; short answer; submit; 28 complete review rows; reopen from local history; open DE2 and DE3; retain original 5-game hub",
+    "scoring_all_correct": "PASS DE1, DE2 and DE3 score 40/40 = 10/10 in unit tests",
+    "runtime_js_errors": 0,
+    "server_http": "PASS server health, root HTML, bank JS static, exam start, 28-answer submission, teacher stats authorization and exam metrics",
+    "local_file_url": "NOT directly tested: browser navigation to file:// blocked by administrator",
+    "real_network_sync": "NOT tested with a real school network, only loopback HTTP API test"
+  },
+  "limitations": [
+    "Offline records live on the browser/device, not centralized automatically.",
+    "Centralized SQLite requires server.py, configured password and secure school deployment.",
+    "Answers and detailed solutions are delivered as part of the offline source bank and not appropriate for secured high-stakes testing.",
+    "Original solution content has been transferred from Word; final scientific and pedagogical review remains the teacher responsibility.",
+    "Test 2 Word cover also labels ĐỀ SỐ 1; product distinguishes it by uploaded filename/order.",
+    "In Test 1 an acetylene question was inserted inside the prior solution text without its own item number; it is separated for scoring and flagged as an editorial note."
+  ]
+}

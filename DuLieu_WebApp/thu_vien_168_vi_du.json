@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "CHAT-001",
+    "topic": "octet",
+    "formula": "Li",
+    "name": "Lithium (nguyên tử)",
+    "kind": "atom",
+    "principle": "Kim loại nhóm IA, có 1 electron hóa trị; thường nhường 1e⁻ tạo Li⁺.",
+    "tip": "Li⁺ có cấu hình electron của He.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-002",
+    "topic": "octet",
+    "formula": "Na",
+    "name": "Sodium (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 1 electron hóa trị, dễ nhường 1e⁻ để tạo Na⁺.",
+    "tip": "Na⁺ có 10 electron, cấu hình giống Ne.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-003",
+    "topic": "octet",
+    "formula": "K",
+    "name": "Potassium (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 1 electron hóa trị, thường tạo K⁺.",
+    "tip": "K⁺ có cấu hình giống Ar.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-004",
+    "topic": "octet",
+    "formula": "Mg",
+    "name": "Magnesium (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 2 electron hóa trị, thường tạo Mg²⁺.",
+    "tip": "Mg²⁺ có cấu hình giống Ne.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-005",
+    "topic": "octet",
+    "formula": "Ca",
+    "name": "Calcium (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 2 electron hóa trị; thường tạo Ca²⁺.",
+    "tip": "Ca²⁺ có cấu hình giống Ar.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-006",
+    "topic": "octet",
+    "formula": "Al",
+    "name": "Aluminium (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 3 electron hóa trị, có thể tạo Al³⁺.",
+    "tip": "Al³⁺ có cấu hình giống Ne.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-007",
+    "topic": "octet",
+    "formula": "F",
+    "name": "Fluorine (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 7 electron hóa trị, dễ nhận 1e⁻ tạo F⁻.",
+    "tip": "F⁻ có 10 electron, giống Ne.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-008",
+    "topic": "octet",
+    "formula": "Cl",
+    "name": "Chlorine (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 7 electron hóa trị, thường nhận 1e⁻ tạo Cl⁻.",
+    "tip": "Cl⁻ có 18 electron, giống Ar.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-009",
+    "topic": "octet",
+    "formula": "O",
+    "name": "Oxygen (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 6 electron hóa trị, có thể nhận 2e⁻ tạo O²⁻.",
+    "tip": "O²⁻ có 10 electron, giống Ne.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-010",
+    "topic": "octet",
+    "formula": "S",
+    "name": "Sulfur (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 6 electron hóa trị; trong hợp chất ion có thể tạo S²⁻.",
+    "tip": "Không phải hợp chất lưu huỳnh nào cũng chứa S²⁻.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-011",
+    "topic": "octet",
+    "formula": "N",
+    "name": "Nitrogen (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 5 electron hóa trị; có thể dùng chung 3 cặp e trong N₂.",
+    "tip": "Trong N₂, mỗi nguyên tử N có 8 e xung quanh.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-012",
+    "topic": "octet",
+    "formula": "H",
+    "name": "Hydrogen (nguyên tử)",
+    "kind": "atom",
+    "principle": "Có 1 electron, theo quy tắc duet có xu hướng đạt 2 electron quanh H.",
+    "tip": "H tuân theo duet, không phải octet.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-013",
+    "topic": "octet",
+    "formula": "He",
+    "name": "Helium (khí hiếm)",
+    "kind": "noble",
+    "principle": "Lớp 1s có 2 electron và đã bền.",
+    "tip": "Ngoại lệ của mốc 8 electron: He chỉ cần 2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-014",
+    "topic": "octet",
+    "formula": "Ne",
+    "name": "Neon (khí hiếm)",
+    "kind": "noble",
+    "principle": "Lớp ngoài cùng có 8 electron; khí hiếm.",
+    "tip": "Cấu hình bền để so sánh với Na⁺, F⁻ và O²⁻.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-015",
+    "topic": "octet",
+    "formula": "Ar",
+    "name": "Argon (khí hiếm)",
+    "kind": "noble",
+    "principle": "Lớp ngoài cùng bão hòa 8 electron.",
+    "tip": "Cấu hình bền để so sánh với K⁺, Ca²⁺, Cl⁻.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-016",
+    "topic": "octet",
+    "formula": "BF3",
+    "name": "Boron trifluoride",
+    "kind": "molecular",
+    "principle": "Trong Lewis đơn giản, B chỉ có 6 electron quanh nguyên tử trung tâm.",
+    "tip": "Ví dụ ngoại lệ octet thiếu electron.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-017",
+    "topic": "octet",
+    "formula": "BCl3",
+    "name": "Boron trichloride",
+    "kind": "molecular",
+    "principle": "Trong Lewis thông thường, B có 6 electron quanh nguyên tử trung tâm.",
+    "tip": "B là trung tâm thiếu octet.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-018",
+    "topic": "octet",
+    "formula": "BeCl2",
+    "name": "Beryllium chloride",
+    "kind": "molecular",
+    "principle": "Ở dạng phân tử khí, Be được biểu diễn với 4 electron liên kết xung quanh.",
+    "tip": "Ngoại lệ octet; cấu trúc chất rắn phức tạp hơn mô hình phân tử đơn.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-019",
+    "topic": "octet",
+    "formula": "PCl5",
+    "name": "Phosphorus pentachloride",
+    "kind": "molecular",
+    "principle": "Mô hình Lewis PCl₅ có 5 liên kết quanh P (10 electron chia sẻ).",
+    "tip": "Ngoại lệ vượt octet; thể rắn có dạng ion, không suy diễn như phân tử khí.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-020",
+    "topic": "octet",
+    "formula": "SF6",
+    "name": "Sulfur hexafluoride",
+    "kind": "molecular",
+    "principle": "Lewis có 6 liên kết S–F, biểu diễn 12 electron quanh S.",
+    "tip": "Trường hợp vượt octet trong mô hình Lewis.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-021",
+    "topic": "octet",
+    "formula": "NO",
+    "name": "Nitrogen monoxide",
+    "kind": "molecular",
+    "principle": "Phân tử có tổng số electron hóa trị lẻ (11 electron).",
+    "tip": "Ví dụ gốc tự do; không thể thỏa octet hoàn toàn cho cả hai nguyên tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-022",
+    "topic": "octet",
+    "formula": "NO2",
+    "name": "Nitrogen dioxide",
+    "kind": "molecular",
+    "principle": "Phân tử có tổng 17 electron hóa trị (số lẻ).",
+    "tip": "NO₂ là chất có electron độc thân.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-023",
+    "topic": "octet",
+    "formula": "N2",
+    "name": "Dinitrogen",
+    "kind": "molecular",
+    "principle": "Hai nguyên tử N góp chung 3 cặp electron.",
+    "tip": "Liên kết ba N≡N; mỗi N thỏa octet.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-024",
+    "topic": "octet",
+    "formula": "O2",
+    "name": "Dioxygen",
+    "kind": "molecular",
+    "principle": "Hai nguyên tử O có liên kết đôi O=O trong Lewis cơ bản.",
+    "tip": "Mỗi O thỏa octet trong mô hình Lewis.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-025",
+    "topic": "ion",
+    "formula": "NaCl",
+    "name": "Sodium chloride",
+    "kind": "ionic",
+    "principle": "Na⁺ và Cl⁻ tạo mạng tinh thể ion; tỉ lệ 1:1.",
+    "tip": "Ion Na⁺ có 6 Cl⁻ lân cận gần nhất trong cấu trúc muối ăn.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-026",
+    "topic": "ion",
+    "formula": "KCl",
+    "name": "Potassium chloride",
+    "kind": "ionic",
+    "principle": "Tinh thể chứa K⁺ và Cl⁻.",
+    "tip": "Tổng điện tích: +1 + (−1)=0.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-027",
+    "topic": "ion",
+    "formula": "LiF",
+    "name": "Lithium fluoride",
+    "kind": "ionic",
+    "principle": "Tinh thể gồm Li⁺ và F⁻.",
+    "tip": "Cation hóa trị I, anion hóa trị I nên công thức 1:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-028",
+    "topic": "ion",
+    "formula": "NaF",
+    "name": "Sodium fluoride",
+    "kind": "ionic",
+    "principle": "Tinh thể gồm Na⁺ và F⁻.",
+    "tip": "Không biểu diễn NaF như một phân tử cộng hóa trị đơn lẻ khi mô tả tinh thể.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-029",
+    "topic": "ion",
+    "formula": "KBr",
+    "name": "Potassium bromide",
+    "kind": "ionic",
+    "principle": "K⁺ hút tĩnh điện Br⁻.",
+    "tip": "Mô hình hợp chất ion giữa kim loại kiềm và halogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-030",
+    "topic": "ion",
+    "formula": "KI",
+    "name": "Potassium iodide",
+    "kind": "ionic",
+    "principle": "Tinh thể chứa K⁺ và I⁻.",
+    "tip": "Tỉ lệ số ion 1:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-031",
+    "topic": "ion",
+    "formula": "NaBr",
+    "name": "Sodium bromide",
+    "kind": "ionic",
+    "principle": "Na⁺ và Br⁻.",
+    "tip": "Cân bằng điện tích một–một.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-032",
+    "topic": "ion",
+    "formula": "LiCl",
+    "name": "Lithium chloride",
+    "kind": "ionic",
+    "principle": "Li⁺ và Cl⁻, liên kết ion chiếm ưu thế.",
+    "tip": "Một số muối nhỏ có phần đóng góp cộng hóa trị; phân loại theo mức độ phổ thông.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-033",
+    "topic": "ion",
+    "formula": "MgO",
+    "name": "Magnesium oxide",
+    "kind": "ionic",
+    "principle": "Tinh thể chứa Mg²⁺ và O²⁻.",
+    "tip": "2+ và 2− triệt tiêu theo tỉ lệ 1:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-034",
+    "topic": "ion",
+    "formula": "CaO",
+    "name": "Calcium oxide",
+    "kind": "ionic",
+    "principle": "Tinh thể chứa Ca²⁺ và O²⁻.",
+    "tip": "Ví dụ oxit bazơ ion điển hình.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-035",
+    "topic": "ion",
+    "formula": "BaO",
+    "name": "Barium oxide",
+    "kind": "ionic",
+    "principle": "Hợp chất chủ yếu gồm Ba²⁺ và O²⁻.",
+    "tip": "Tỉ lệ ion 1:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-036",
+    "topic": "ion",
+    "formula": "Na2O",
+    "name": "Sodium oxide",
+    "kind": "ionic",
+    "principle": "2Na⁺ kết hợp O²⁻.",
+    "tip": "Đặt chỉ số 2 ở Na để trung hòa điện tích.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-037",
+    "topic": "ion",
+    "formula": "K2O",
+    "name": "Potassium oxide",
+    "kind": "ionic",
+    "principle": "2K⁺ và O²⁻.",
+    "tip": "Tổng điện tích 2(+1)+(−2)=0.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-038",
+    "topic": "ion",
+    "formula": "CaCl2",
+    "name": "Calcium chloride",
+    "kind": "ionic",
+    "principle": "Ca²⁺ cần 2Cl⁻.",
+    "tip": "Công thức CaCl₂.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-039",
+    "topic": "ion",
+    "formula": "MgCl2",
+    "name": "Magnesium chloride",
+    "kind": "ionic",
+    "principle": "Mg²⁺ cần 2Cl⁻.",
+    "tip": "Lập công thức từ điện tích 2+ và 1−.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-040",
+    "topic": "ion",
+    "formula": "MgF2",
+    "name": "Magnesium fluoride",
+    "kind": "ionic",
+    "principle": "Mg²⁺ cần 2F⁻.",
+    "tip": "Tỉ lệ Mg:F = 1:2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-041",
+    "topic": "ion",
+    "formula": "CaF2",
+    "name": "Calcium fluoride",
+    "kind": "ionic",
+    "principle": "Ca²⁺ và 2F⁻.",
+    "tip": "Ví dụ muối fluoride của kim loại kiềm thổ.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-042",
+    "topic": "ion",
+    "formula": "BaCl2",
+    "name": "Barium chloride",
+    "kind": "ionic",
+    "principle": "Ba²⁺ và 2Cl⁻.",
+    "tip": "Tỉ lệ 1:2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-043",
+    "topic": "ion",
+    "formula": "MgBr2",
+    "name": "Magnesium bromide",
+    "kind": "ionic",
+    "principle": "Mg²⁺ và 2Br⁻.",
+    "tip": "Tỉ lệ 1:2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-044",
+    "topic": "ion",
+    "formula": "CaBr2",
+    "name": "Calcium bromide",
+    "kind": "ionic",
+    "principle": "Ca²⁺ và 2Br⁻.",
+    "tip": "Tỉ lệ 1:2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-045",
+    "topic": "ion",
+    "formula": "Al2O3",
+    "name": "Aluminium oxide",
+    "kind": "ionic",
+    "principle": "Chủ yếu mạng Al³⁺/O²⁻ có tính ion đáng kể, đồng thời có tính cộng hóa trị.",
+    "tip": "Tỉ lệ 2:3 để trung hòa điện tích; không xem là 100% ion.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-046",
+    "topic": "ion",
+    "formula": "AlF3",
+    "name": "Aluminium fluoride",
+    "kind": "ionic",
+    "principle": "Al³⁺ và F⁻ tạo mạng hợp chất ion.",
+    "tip": "Tỉ lệ 1:3.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-047",
+    "topic": "ion",
+    "formula": "Na2S",
+    "name": "Sodium sulfide",
+    "kind": "ionic",
+    "principle": "2Na⁺ và S²⁻.",
+    "tip": "Tỉ lệ 2:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-048",
+    "topic": "ion",
+    "formula": "K2S",
+    "name": "Potassium sulfide",
+    "kind": "ionic",
+    "principle": "2K⁺ và S²⁻.",
+    "tip": "Tỉ lệ 2:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-049",
+    "topic": "ion",
+    "formula": "CaS",
+    "name": "Calcium sulfide",
+    "kind": "ionic",
+    "principle": "Ca²⁺ và S²⁻.",
+    "tip": "Tỉ lệ 1:1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-050",
+    "topic": "ion",
+    "formula": "FeO",
+    "name": "Iron(II) oxide",
+    "kind": "ionic",
+    "principle": "Chủ yếu Fe²⁺ và O²⁻ trong mô hình ion.",
+    "tip": "Số oxi hóa của Fe là +2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-051",
+    "topic": "ion",
+    "formula": "Fe2O3",
+    "name": "Iron(III) oxide",
+    "kind": "ionic",
+    "principle": "Chủ yếu Fe³⁺ và O²⁻ trong mô hình ion.",
+    "tip": "Tỉ lệ Fe:O = 2:3.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-052",
+    "topic": "ion",
+    "formula": "CuO",
+    "name": "Copper(II) oxide",
+    "kind": "ionic",
+    "principle": "Chủ yếu Cu²⁺ và O²⁻ trong mô hình ion.",
+    "tip": "Số oxi hóa Cu là +2.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-053",
+    "topic": "ion",
+    "formula": "Cu2O",
+    "name": "Copper(I) oxide",
+    "kind": "ionic",
+    "principle": "Chủ yếu 2Cu⁺ và O²⁻ trong mô hình ion.",
+    "tip": "Số oxi hóa Cu là +1.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-054",
+    "topic": "ion",
+    "formula": "NaOH",
+    "name": "Sodium hydroxide",
+    "kind": "ionic",
+    "principle": "Liên kết ion giữa Na⁺ và OH⁻; trong OH⁻ là liên kết cộng hóa trị O–H.",
+    "tip": "Không kết luận mọi liên kết trong hợp chất đều là ion.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-055",
+    "topic": "ion",
+    "formula": "KOH",
+    "name": "Potassium hydroxide",
+    "kind": "ionic",
+    "principle": "Liên kết ion giữa K⁺ và OH⁻; O–H trong OH⁻ là cộng hóa trị.",
+    "tip": "Hợp chất có cả hai kiểu liên kết ở hai cấp độ.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-056",
+    "topic": "ion",
+    "formula": "Ca(OH)2",
+    "name": "Calcium hydroxide",
+    "kind": "ionic",
+    "principle": "Ca²⁺ và 2OH⁻; O–H trong nhóm hydroxide là cộng hóa trị.",
+    "tip": "Cần ngoặc (OH)₂.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-057",
+    "topic": "ion",
+    "formula": "Na2CO3",
+    "name": "Sodium carbonate",
+    "kind": "ionic",
+    "principle": "2Na⁺ và CO₃²⁻; bên trong CO₃²⁻ có liên kết cộng hóa trị.",
+    "tip": "Không nhầm ion carbonate với nguyên tử đơn.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-058",
+    "topic": "ion",
+    "formula": "CaCO3",
+    "name": "Calcium carbonate",
+    "kind": "ionic",
+    "principle": "Ca²⁺ và CO₃²⁻; trong ion CO₃²⁻ là liên kết cộng hóa trị.",
+    "tip": "Đá vôi chứa hợp chất ion có nhóm đa nguyên tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-059",
+    "topic": "ion",
+    "formula": "Na2SO4",
+    "name": "Sodium sulfate",
+    "kind": "ionic",
+    "principle": "2Na⁺ và SO₄²⁻; liên kết S–O trong sulfate có bản chất cộng hóa trị.",
+    "tip": "Đơn vị công thức chứa nhóm sulfate.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-060",
+    "topic": "ion",
+    "formula": "K2SO4",
+    "name": "Potassium sulfate",
+    "kind": "ionic",
+    "principle": "2K⁺ và SO₄²⁻.",
+    "tip": "Tổng điện tích trung hòa.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-061",
+    "topic": "ion",
+    "formula": "NH4Cl",
+    "name": "Ammonium chloride",
+    "kind": "ionic",
+    "principle": "NH₄⁺ và Cl⁻ liên kết ion; trong NH₄⁺ có liên kết cộng hóa trị N–H.",
+    "tip": "Không bắt buộc hợp chất ion phải có cation kim loại.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-062",
+    "topic": "ion",
+    "formula": "NH4NO3",
+    "name": "Ammonium nitrate",
+    "kind": "ionic",
+    "principle": "NH₄⁺ hút NO₃⁻; bên trong mỗi ion đa nguyên tử có liên kết cộng hóa trị.",
+    "tip": "Chú trọng cấu tạo ion, không xử lý chất bằng thí nghiệm không phù hợp.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-063",
+    "topic": "ion",
+    "formula": "NaNO3",
+    "name": "Sodium nitrate",
+    "kind": "ionic",
+    "principle": "Na⁺ và NO₃⁻; trong nitrate có liên kết cộng hóa trị.",
+    "tip": "Muối có ion đa nguyên tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-064",
+    "topic": "ion",
+    "formula": "NaHCO3",
+    "name": "Sodium hydrogen carbonate",
+    "kind": "ionic",
+    "principle": "Na⁺ và HCO₃⁻; trong ion HCO₃⁻ có các liên kết cộng hóa trị.",
+    "tip": "Baking soda có cả liên kết ion và nội ion cộng hóa trị.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-065",
+    "topic": "ion",
+    "formula": "CuSO4",
+    "name": "Copper(II) sulfate",
+    "kind": "ionic",
+    "principle": "Cu²⁺ và SO₄²⁻; liên kết nội ion sulfate là cộng hóa trị.",
+    "tip": "Muối đồng(II) sulfate (khan), không đồng nhất với dạng ngậm nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-066",
+    "topic": "ion",
+    "formula": "Na3PO4",
+    "name": "Trisodium phosphate",
+    "kind": "ionic",
+    "principle": "3Na⁺ và PO₄³⁻.",
+    "tip": "Tổng điện tích +3 và −3 triệt tiêu.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-067",
+    "topic": "ion",
+    "formula": "Mg3N2",
+    "name": "Magnesium nitride",
+    "kind": "ionic",
+    "principle": "3Mg²⁺ và 2N³⁻.",
+    "tip": "Tỉ lệ 3:2 để cân bằng +6 và −6.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-068",
+    "topic": "ion",
+    "formula": "Na3N",
+    "name": "Sodium nitride",
+    "kind": "ionic",
+    "principle": "3Na⁺ và N³⁻ trong mô hình ion.",
+    "tip": "Ví dụ lập công thức theo điện tích; không phải muối thông dụng bền trong không khí ẩm.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-069",
+    "topic": "covalent",
+    "formula": "H2",
+    "name": "Hydrogen",
+    "kind": "molecular",
+    "principle": "H–H: một liên kết đơn không phân cực.",
+    "tip": "1 liên kết σ; H theo quy tắc duet.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-070",
+    "topic": "covalent",
+    "formula": "F2",
+    "name": "Fluorine",
+    "kind": "molecular",
+    "principle": "F–F: liên kết đơn không phân cực.",
+    "tip": "1 liên kết σ.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-071",
+    "topic": "covalent",
+    "formula": "Cl2",
+    "name": "Chlorine",
+    "kind": "molecular",
+    "principle": "Cl–Cl: liên kết đơn không phân cực.",
+    "tip": "Cặp e liên kết chia đều giữa hai nguyên tử giống nhau.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-072",
+    "topic": "covalent",
+    "formula": "Br2",
+    "name": "Bromine",
+    "kind": "molecular",
+    "principle": "Br–Br: liên kết đơn không phân cực.",
+    "tip": "Có lực London giữa các phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-073",
+    "topic": "covalent",
+    "formula": "I2",
+    "name": "Iodine",
+    "kind": "molecular",
+    "principle": "I–I: liên kết đơn không phân cực.",
+    "tip": "Ở nhiệt độ thường là chất rắn phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-074",
+    "topic": "covalent",
+    "formula": "N2",
+    "name": "Nitrogen",
+    "kind": "molecular",
+    "principle": "N≡N: liên kết ba giữa hai N.",
+    "tip": "1σ + 2π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-075",
+    "topic": "covalent",
+    "formula": "O2",
+    "name": "Oxygen",
+    "kind": "molecular",
+    "principle": "O=O: liên kết đôi theo Lewis.",
+    "tip": "1σ + 1π theo mô hình liên kết hóa trị.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-076",
+    "topic": "covalent",
+    "formula": "HCl",
+    "name": "Hydrogen chloride",
+    "kind": "molecular",
+    "principle": "H–Cl là liên kết cộng hóa trị phân cực.",
+    "tip": "HCl khí gồm các phân tử; khi tan trong nước có thể phân li thành ion.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-077",
+    "topic": "covalent",
+    "formula": "HBr",
+    "name": "Hydrogen bromide",
+    "kind": "molecular",
+    "principle": "H–Br là liên kết cộng hóa trị phân cực.",
+    "tip": "Độ phân cực của liên kết khác tính chất dung dịch.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-078",
+    "topic": "covalent",
+    "formula": "HI",
+    "name": "Hydrogen iodide",
+    "kind": "molecular",
+    "principle": "H–I là liên kết cộng hóa trị phân cực.",
+    "tip": "Phân biệt phân tử HI và dung dịch axit.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-079",
+    "topic": "covalent",
+    "formula": "HF",
+    "name": "Hydrogen fluoride",
+    "kind": "molecular",
+    "principle": "H–F rất phân cực.",
+    "tip": "HF tinh khiết có liên kết hydrogen giữa các phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-080",
+    "topic": "covalent",
+    "formula": "H2O",
+    "name": "Water",
+    "kind": "molecular",
+    "principle": "Có hai liên kết O–H phân cực, phân tử dạng gấp khúc.",
+    "tip": "Phân tử phân cực; có liên kết hydrogen giữa các phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-081",
+    "topic": "covalent",
+    "formula": "NH3",
+    "name": "Ammonia",
+    "kind": "molecular",
+    "principle": "Có ba liên kết N–H phân cực và cặp e chưa liên kết trên N.",
+    "tip": "Hình chóp tam giác; tạo liên kết hydrogen giữa các phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-082",
+    "topic": "covalent",
+    "formula": "CH4",
+    "name": "Methane",
+    "kind": "molecular",
+    "principle": "Có bốn liên kết C–H σ; phân tử tứ diện.",
+    "tip": "Phân tử gần như không phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-083",
+    "topic": "covalent",
+    "formula": "CO2",
+    "name": "Carbon dioxide",
+    "kind": "molecular",
+    "principle": "O=C=O: hai liên kết đôi phân cực nhưng phân tử thẳng, đối xứng.",
+    "tip": "Phân tử không phân cực (moment lưỡng cực bằng 0).",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-084",
+    "topic": "covalent",
+    "formula": "CO",
+    "name": "Carbon monoxide",
+    "kind": "molecular",
+    "principle": "C và O liên kết cộng hóa trị bậc ba trong mô tả Lewis đơn giản.",
+    "tip": "Có đóng góp phối trí trong một biểu diễn Lewis; là phân tử phân cực yếu.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-085",
+    "topic": "covalent",
+    "formula": "SO2",
+    "name": "Sulfur dioxide",
+    "kind": "molecular",
+    "principle": "Liên kết S–O phân cực, phân tử gấp khúc.",
+    "tip": "Phân tử phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-086",
+    "topic": "covalent",
+    "formula": "SO3",
+    "name": "Sulfur trioxide",
+    "kind": "molecular",
+    "principle": "Cấu trúc phẳng tam giác đối xứng trong pha khí.",
+    "tip": "Các liên kết S–O có tính phân cực, nhưng phân tử khí không có moment lưỡng cực tổng.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-087",
+    "topic": "covalent",
+    "formula": "NO",
+    "name": "Nitrogen monoxide",
+    "kind": "molecular",
+    "principle": "Phân tử dị hạt có electron lẻ.",
+    "tip": "Ví dụ ngoại lệ octet.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-088",
+    "topic": "covalent",
+    "formula": "NO2",
+    "name": "Nitrogen dioxide",
+    "kind": "molecular",
+    "principle": "Phân tử gấp khúc có electron lẻ.",
+    "tip": "Không ép NO₂ vào mô hình Lewis đủ 8 electron cho mọi nguyên tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-089",
+    "topic": "covalent",
+    "formula": "N2O",
+    "name": "Dinitrogen monoxide",
+    "kind": "molecular",
+    "principle": "Phân tử mạch N–N–O, có cộng hưởng.",
+    "tip": "Phân tử tuyến tính và có cực nhỏ.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-090",
+    "topic": "covalent",
+    "formula": "H2S",
+    "name": "Hydrogen sulfide",
+    "kind": "molecular",
+    "principle": "Liên kết H–S phân cực yếu, phân tử gấp khúc.",
+    "tip": "Không tạo mạng liên kết hydrogen mạnh như H₂O.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-091",
+    "topic": "covalent",
+    "formula": "PH3",
+    "name": "Phosphine",
+    "kind": "molecular",
+    "principle": "Ba liên kết P–H và cặp electron riêng trên P.",
+    "tip": "Mô hình chóp tam giác; không tạo liên kết hydrogen đáng kể trong mẫu tinh khiết.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-092",
+    "topic": "covalent",
+    "formula": "CH3OH",
+    "name": "Methanol",
+    "kind": "molecular",
+    "principle": "Liên kết C–O và O–H cộng hóa trị phân cực.",
+    "tip": "Nhóm –OH tạo liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-093",
+    "topic": "covalent",
+    "formula": "C2H5OH",
+    "name": "Ethanol",
+    "kind": "molecular",
+    "principle": "Có liên kết σ C–C, C–O, C–H, O–H.",
+    "tip": "Nhóm –OH tương tác hydrogen với nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-094",
+    "topic": "covalent",
+    "formula": "CH3COOH",
+    "name": "Acetic acid",
+    "kind": "molecular",
+    "principle": "Chứa nhóm –COOH với liên kết C=O và O–H.",
+    "tip": "Có thể tạo dimer liên kết hydrogen trong môi trường phù hợp.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-095",
+    "topic": "covalent",
+    "formula": "C2H6",
+    "name": "Ethane",
+    "kind": "molecular",
+    "principle": "Chỉ có liên kết đơn C–C và C–H.",
+    "tip": "7σ, 0π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-096",
+    "topic": "covalent",
+    "formula": "C2H4",
+    "name": "Ethene",
+    "kind": "molecular",
+    "principle": "Có một liên kết đôi C=C.",
+    "tip": "5σ và 1π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-097",
+    "topic": "covalent",
+    "formula": "C2H2",
+    "name": "Ethyne",
+    "kind": "molecular",
+    "principle": "Có một liên kết ba C≡C.",
+    "tip": "3σ và 2π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-098",
+    "topic": "covalent",
+    "formula": "C3H8",
+    "name": "Propane",
+    "kind": "molecular",
+    "principle": "Các liên kết C–C và C–H đều là đơn.",
+    "tip": "10σ, 0π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-099",
+    "topic": "covalent",
+    "formula": "C3H6",
+    "name": "Propene",
+    "kind": "molecular",
+    "principle": "Cấu tạo CH₃–CH=CH₂ có một liên kết đôi.",
+    "tip": "8σ và 1π (đối với propene).",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-100",
+    "topic": "covalent",
+    "formula": "C3H4",
+    "name": "Propyne",
+    "kind": "molecular",
+    "principle": "Cấu tạo CH₃–C≡CH có một liên kết ba.",
+    "tip": "6σ và 2π (đối với propyne).",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-101",
+    "topic": "covalent",
+    "formula": "C4H10",
+    "name": "Butane",
+    "kind": "molecular",
+    "principle": "Alkane có 3 liên kết C–C đơn và 10 C–H.",
+    "tip": "13σ, 0π (cả các đồng phân mạch hở).",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-102",
+    "topic": "covalent",
+    "formula": "C6H6",
+    "name": "Benzene",
+    "kind": "molecular",
+    "principle": "Vòng sáu C phẳng với hệ electron π liên hợp phi định xứ.",
+    "tip": "Không diễn giải benzene như chỉ có ba liên kết đôi độc lập cố định.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-103",
+    "topic": "covalent",
+    "formula": "CCl4",
+    "name": "Carbon tetrachloride",
+    "kind": "molecular",
+    "principle": "4 liên kết C–Cl phân cực, cấu trúc tứ diện đối xứng.",
+    "tip": "Phân tử không phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-104",
+    "topic": "covalent",
+    "formula": "CHCl3",
+    "name": "Chloroform",
+    "kind": "molecular",
+    "principle": "CHCl₃ dạng tứ diện không đối xứng.",
+    "tip": "Phân tử phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-105",
+    "topic": "covalent",
+    "formula": "CH2Cl2",
+    "name": "Dichloromethane",
+    "kind": "molecular",
+    "principle": "Có hai liên kết C–Cl, hai C–H trên carbon tứ diện.",
+    "tip": "Phân tử phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-106",
+    "topic": "covalent",
+    "formula": "CF4",
+    "name": "Carbon tetrafluoride",
+    "kind": "molecular",
+    "principle": "4 liên kết C–F phân cực trong tứ diện đều.",
+    "tip": "Phân tử không phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-107",
+    "topic": "covalent",
+    "formula": "BF3",
+    "name": "Boron trifluoride",
+    "kind": "molecular",
+    "principle": "B–F phân cực; phân tử tam giác phẳng đối xứng.",
+    "tip": "Phân tử không phân cực; nguyên tử B thiếu octet trong Lewis cơ bản.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-108",
+    "topic": "covalent",
+    "formula": "PCl3",
+    "name": "Phosphorus trichloride",
+    "kind": "molecular",
+    "principle": "Ba liên kết P–Cl và cặp e riêng trên P.",
+    "tip": "Phân tử chóp tam giác, phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-109",
+    "topic": "covalent",
+    "formula": "PCl5",
+    "name": "Phosphorus pentachloride",
+    "kind": "molecular",
+    "principle": "Trong pha khí có hình lưỡng tháp tam giác.",
+    "tip": "P biểu diễn vượt octet; chất rắn có bản chất cấu trúc khác.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-110",
+    "topic": "covalent",
+    "formula": "SF6",
+    "name": "Sulfur hexafluoride",
+    "kind": "molecular",
+    "principle": "Phân tử bát diện đều gồm 6 liên kết S–F.",
+    "tip": "Mặc dù mỗi S–F phân cực, phân tử không phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-111",
+    "topic": "covalent",
+    "formula": "CS2",
+    "name": "Carbon disulfide",
+    "kind": "molecular",
+    "principle": "S=C=S cấu trúc thẳng.",
+    "tip": "2σ và 2π; phân tử không phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-112",
+    "topic": "covalent",
+    "formula": "H2O2",
+    "name": "Hydrogen peroxide",
+    "kind": "molecular",
+    "principle": "Cấu trúc H–O–O–H, chỉ gồm liên kết đơn.",
+    "tip": "O–O là liên kết đơn; có thể tạo liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-113",
+    "topic": "covalent",
+    "formula": "HCN",
+    "name": "Hydrogen cyanide",
+    "kind": "molecular",
+    "principle": "Cấu trúc H–C≡N.",
+    "tip": "2σ và 2π; phân tử phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-114",
+    "topic": "covalent",
+    "formula": "SiO2",
+    "name": "Silicon dioxide (thạch anh)",
+    "kind": "network",
+    "principle": "Mạng cộng hóa trị 3 chiều gồm các liên kết Si–O.",
+    "tip": "Không phải các phân tử SiO₂ riêng lẻ trong mạng tinh thể thạch anh.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-115",
+    "topic": "covalent",
+    "formula": "SiC",
+    "name": "Silicon carbide",
+    "kind": "network",
+    "principle": "Mạng cộng hóa trị rất bền giữa Si và C.",
+    "tip": "Vật liệu cứng, chịu nhiệt; không có phân tử SiC riêng lẻ trong tinh thể.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-116",
+    "topic": "covalent",
+    "formula": "C",
+    "name": "Carbon (kim cương)",
+    "kind": "network",
+    "principle": "Kim cương: mỗi carbon liên kết cộng hóa trị với 4 carbon khác trong mạng 3D.",
+    "tip": "Cứng và không dẫn điện trong điều kiện thường như graphite.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-117",
+    "topic": "hydrogen",
+    "formula": "H2O",
+    "name": "Water",
+    "kind": "molecular",
+    "principle": "Liên kết O–H phân cực và O còn cặp electron riêng.",
+    "tip": "Các phân tử H₂O tạo mạng liên kết hydrogen mạnh.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-118",
+    "topic": "hydrogen",
+    "formula": "HF",
+    "name": "Hydrogen fluoride",
+    "kind": "molecular",
+    "principle": "H–F rất phân cực; F có cặp e riêng.",
+    "tip": "HF tinh khiết tạo liên kết hydrogen giữa các phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-119",
+    "topic": "hydrogen",
+    "formula": "NH3",
+    "name": "Ammonia",
+    "kind": "molecular",
+    "principle": "Có N–H và cặp electron riêng trên N.",
+    "tip": "Có thể tạo liên kết hydrogen, nhìn chung yếu hơn mạng trong nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-120",
+    "topic": "hydrogen",
+    "formula": "CH3OH",
+    "name": "Methanol",
+    "kind": "molecular",
+    "principle": "Nhóm O–H vừa cho, vừa nhận liên kết hydrogen.",
+    "tip": "Có thể trộn lẫn với nước nhờ liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-121",
+    "topic": "hydrogen",
+    "formula": "C2H5OH",
+    "name": "Ethanol",
+    "kind": "molecular",
+    "principle": "Nhóm –OH tương tác hydrogen với nước và ethanol.",
+    "tip": "Rượu ethanol có tính tan trong nước rất cao.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-122",
+    "topic": "hydrogen",
+    "formula": "CH3CH2CH2OH",
+    "name": "Propan-1-ol",
+    "kind": "molecular",
+    "principle": "Nhóm O–H tạo được liên kết hydrogen.",
+    "tip": "Mạch hydrocarbon dài hơn làm tăng phần kị nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-123",
+    "topic": "hydrogen",
+    "formula": "C2H6O2",
+    "name": "Ethylene glycol",
+    "kind": "molecular",
+    "principle": "Hai nhóm –OH tạo nhiều liên kết hydrogen.",
+    "tip": "Là chất độc; chỉ xét minh họa cấu tạo, không sử dụng thử nếm.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-124",
+    "topic": "hydrogen",
+    "formula": "C3H8O3",
+    "name": "Glycerol",
+    "kind": "molecular",
+    "principle": "Ba nhóm –OH có thể tạo nhiều liên kết hydrogen.",
+    "tip": "Tương tác mạnh với nước, làm tăng độ nhớt.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-125",
+    "topic": "hydrogen",
+    "formula": "CH3COOH",
+    "name": "Acetic acid",
+    "kind": "molecular",
+    "principle": "Nhóm –COOH có O–H cho và O của C=O nhận liên kết hydrogen.",
+    "tip": "Trong pha thích hợp có thể tạo dimer liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-126",
+    "topic": "hydrogen",
+    "formula": "HCOOH",
+    "name": "Formic acid",
+    "kind": "molecular",
+    "principle": "Nhóm –COOH tạo được liên kết hydrogen.",
+    "tip": "Cần phân biệt liên kết H nội phân tử với liên phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-127",
+    "topic": "hydrogen",
+    "formula": "CH3NH2",
+    "name": "Methylamine",
+    "kind": "molecular",
+    "principle": "Có liên kết N–H và cặp electron tự do trên N.",
+    "tip": "Có thể hình thành liên kết hydrogen với nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-128",
+    "topic": "hydrogen",
+    "formula": "C2H5NH2",
+    "name": "Ethylamine",
+    "kind": "molecular",
+    "principle": "Có nhóm –NH₂.",
+    "tip": "Có thể cho và nhận liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-129",
+    "topic": "hydrogen",
+    "formula": "NH2OH",
+    "name": "Hydroxylamine",
+    "kind": "molecular",
+    "principle": "Có nhóm N–H, O–H và các cặp e riêng.",
+    "tip": "Tạo được liên kết hydrogen; không thực hiện thí nghiệm nếu không có hướng dẫn an toàn.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-130",
+    "topic": "hydrogen",
+    "formula": "C6H5OH",
+    "name": "Phenol",
+    "kind": "molecular",
+    "principle": "Nhóm –OH gắn vòng thơm tạo liên kết hydrogen.",
+    "tip": "Tính tan trong nước hữu hạn do vòng thơm kị nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-131",
+    "topic": "hydrogen",
+    "formula": "H2O2",
+    "name": "Hydrogen peroxide",
+    "kind": "molecular",
+    "principle": "Hai liên kết O–H và các cặp electron riêng trên O.",
+    "tip": "Có thể hình thành liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-132",
+    "topic": "hydrogen",
+    "formula": "CH4N2O",
+    "name": "Urea",
+    "kind": "molecular",
+    "principle": "Nhóm N–H là bên cho, nhóm C=O là bên nhận liên kết hydrogen.",
+    "tip": "Nhiều vị trí tạo liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-133",
+    "topic": "hydrogen",
+    "formula": "C6H12O6",
+    "name": "Glucose",
+    "kind": "molecular",
+    "principle": "Nhiều nhóm –OH tạo liên kết hydrogen với nước.",
+    "tip": "Độ tan lớn nhờ nhiều nhóm hydroxyl.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-134",
+    "topic": "hydrogen",
+    "formula": "C12H22O11",
+    "name": "Sucrose",
+    "kind": "molecular",
+    "principle": "Chứa nhiều nhóm –OH.",
+    "tip": "Tan tốt trong nước do tạo nhiều liên kết hydrogen.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-135",
+    "topic": "hydrogen",
+    "formula": "CH3OCH3",
+    "name": "Dimethyl ether",
+    "kind": "molecular",
+    "principle": "Không có O–H/N–H; có cặp e riêng trên O.",
+    "tip": "Không tự tạo liên kết hydrogen kiểu O–H···O mạnh trong mẫu tinh khiết, nhưng nhận liên kết H từ nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-136",
+    "topic": "hydrogen",
+    "formula": "CH3COCH3",
+    "name": "Acetone",
+    "kind": "molecular",
+    "principle": "Có nhóm C=O là vị trí nhận liên kết hydrogen.",
+    "tip": "Không có nhóm O–H/N–H để tự làm bên cho trong mẫu tinh khiết.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-137",
+    "topic": "hydrogen",
+    "formula": "CH3CHO",
+    "name": "Acetaldehyde",
+    "kind": "molecular",
+    "principle": "Nhóm C=O nhận liên kết hydrogen từ nước.",
+    "tip": "Không tự cho liên kết hydrogen mạnh kiểu N/O/F–H.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-138",
+    "topic": "hydrogen",
+    "formula": "H2S",
+    "name": "Hydrogen sulfide",
+    "kind": "molecular",
+    "principle": "Không có N–H, O–H, F–H.",
+    "tip": "Tương tác van der Waals chiếm ưu thế, không có liên kết hydrogen mạnh kiểu nước.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-139",
+    "topic": "hydrogen",
+    "formula": "HCl",
+    "name": "Hydrogen chloride",
+    "kind": "molecular",
+    "principle": "H–Cl phân cực, nhưng không hình thành mạng liên kết H mạnh thông thường.",
+    "tip": "Không dùng một cách máy móc độ phân cực để kết luận có liên kết hydrogen mạnh.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-140",
+    "topic": "hydrogen",
+    "formula": "CH4",
+    "name": "Methane",
+    "kind": "molecular",
+    "principle": "Phân tử gần như không phân cực.",
+    "tip": "Giữa các phân tử chủ yếu lực phân tán London.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-141",
+    "topic": "hydrogen",
+    "formula": "CO2",
+    "name": "Carbon dioxide",
+    "kind": "molecular",
+    "principle": "Phân tử thẳng, không phân cực.",
+    "tip": "Lực London chủ yếu giữa các phân tử CO₂ tinh khiết.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-142",
+    "topic": "hydrogen",
+    "formula": "CCl4",
+    "name": "Carbon tetrachloride",
+    "kind": "molecular",
+    "principle": "Phân tử tứ diện đối xứng, không phân cực.",
+    "tip": "Lực phân tán London chiếm ưu thế.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-143",
+    "topic": "hydrogen",
+    "formula": "N2",
+    "name": "Nitrogen",
+    "kind": "molecular",
+    "principle": "Đơn chất phân tử N₂ không phân cực.",
+    "tip": "Lực London giữa các phân tử N₂.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-144",
+    "topic": "hydrogen",
+    "formula": "O2",
+    "name": "Oxygen",
+    "kind": "molecular",
+    "principle": "Đơn chất phân tử O₂ không phân cực.",
+    "tip": "Lực London giữa các phân tử O₂.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-145",
+    "topic": "hydrogen",
+    "formula": "F2",
+    "name": "Fluorine",
+    "kind": "molecular",
+    "principle": "Đơn chất F₂ không phân cực.",
+    "tip": "Lực London; phân tử nhỏ, nhiệt độ sôi thấp.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-146",
+    "topic": "hydrogen",
+    "formula": "Cl2",
+    "name": "Chlorine",
+    "kind": "molecular",
+    "principle": "Đơn chất Cl₂ không phân cực.",
+    "tip": "Lực London mạnh hơn F₂ khi xét xu hướng chung.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-147",
+    "topic": "hydrogen",
+    "formula": "Br2",
+    "name": "Bromine",
+    "kind": "molecular",
+    "principle": "Đơn chất Br₂ không phân cực.",
+    "tip": "Lực London làm Br₂ ở thể lỏng ở nhiệt độ thường.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-148",
+    "topic": "hydrogen",
+    "formula": "I2",
+    "name": "Iodine",
+    "kind": "molecular",
+    "principle": "Đơn chất I₂ không phân cực.",
+    "tip": "Lực London mạnh, I₂ ở thể rắn ở nhiệt độ thường.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-149",
+    "topic": "hydrogen",
+    "formula": "Ne",
+    "name": "Neon",
+    "kind": "noble",
+    "principle": "Khí hiếm đơn nguyên tử có vỏ e bão hòa.",
+    "tip": "Nguyên tử Ne tương tác London yếu.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-150",
+    "topic": "hydrogen",
+    "formula": "Ar",
+    "name": "Argon",
+    "kind": "noble",
+    "principle": "Khí hiếm đơn nguyên tử.",
+    "tip": "Có lực phân tán London giữa các nguyên tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-151",
+    "topic": "hydrogen",
+    "formula": "Xe",
+    "name": "Xenon",
+    "kind": "noble",
+    "principle": "Nguyên tử khí hiếm lớn, dễ bị phân cực hơn Ne.",
+    "tip": "Lực London lớn hơn Ne, nhiệt độ sôi cao hơn Ne.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-152",
+    "topic": "hydrogen",
+    "formula": "C5H12",
+    "name": "n-Pentane",
+    "kind": "molecular",
+    "principle": "Alkane không phân cực, chủ yếu lực London.",
+    "tip": "So sánh đồng phân: tăng phân nhánh làm giảm diện tích tiếp xúc nên thường giảm nhiệt độ sôi.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-153",
+    "topic": "hydrogen",
+    "formula": "C6H14",
+    "name": "n-Hexane",
+    "kind": "molecular",
+    "principle": "Phân tử không phân cực; lực London lớn hơn pentane cùng kiểu mạch.",
+    "tip": "Không tạo liên kết hydrogen kiểu O–H/N–H/F–H.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-154",
+    "topic": "review",
+    "formula": "H2SO4",
+    "name": "Sulfuric acid",
+    "kind": "molecular",
+    "principle": "Trong axit sulfuric tinh khiết có các liên kết cộng hóa trị phân cực S–O và O–H.",
+    "tip": "Khi xét dung dịch, phải tính phân li và hydrat hóa, không coi mọi tương tác là như pha khí.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-155",
+    "topic": "review",
+    "formula": "HNO3",
+    "name": "Nitric acid",
+    "kind": "molecular",
+    "principle": "Các liên kết N–O, O–H là cộng hóa trị trong phân tử HNO₃.",
+    "tip": "Dung dịch HNO₃ thể hiện tính điện li mạnh; phân biệt pha.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-156",
+    "topic": "review",
+    "formula": "H2CO3",
+    "name": "Carbonic acid",
+    "kind": "molecular",
+    "principle": "Chứa liên kết cộng hóa trị giữa H, C, O.",
+    "tip": "Trong nước tồn tại cân bằng phân li; không nhầm với CO₃²⁻.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-157",
+    "topic": "review",
+    "formula": "NaHCO3",
+    "name": "Sodium hydrogen carbonate",
+    "kind": "ionic",
+    "principle": "Na⁺ và HCO₃⁻ hút nhau; trong ion HCO₃⁻ có liên kết cộng hóa trị.",
+    "tip": "Ví dụ phân biệt liên kết giữa ion và trong ion.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-158",
+    "topic": "review",
+    "formula": "CaCO3",
+    "name": "Calcium carbonate",
+    "kind": "ionic",
+    "principle": "Tinh thể chứa Ca²⁺ và CO₃²⁻.",
+    "tip": "Chất rắn ion chứa nhóm đa nguyên tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-159",
+    "topic": "review",
+    "formula": "SiO2",
+    "name": "Silica (thạch anh)",
+    "kind": "network",
+    "principle": "Mạng cộng hóa trị Si–O ba chiều.",
+    "tip": "Không áp dụng quy tắc đơn giản “phi kim–phi kim là phân tử” cho mọi chất.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-160",
+    "topic": "review",
+    "formula": "C",
+    "name": "Carbon (than chì/graphite)",
+    "kind": "network",
+    "principle": "Cấu trúc lớp, các liên kết C–C mạnh trong lớp; giữa các lớp là tương tác yếu.",
+    "tip": "Có electron π phi định xứ làm than chì dẫn điện dọc các lớp.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-161",
+    "topic": "review",
+    "formula": "NH4Cl",
+    "name": "Ammonium chloride",
+    "kind": "ionic",
+    "principle": "Hợp chất ion giữa NH₄⁺ và Cl⁻.",
+    "tip": "Cation NH₄⁺ là ion đa nguyên tử, không phải ion kim loại.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-162",
+    "topic": "review",
+    "formula": "H2O",
+    "name": "Water",
+    "kind": "molecular",
+    "principle": "O–H là liên kết cộng hóa trị phân cực; giữa các phân tử có liên kết hydrogen.",
+    "tip": "Một chất có thể được mô tả bởi cả liên kết nội phân tử và tương tác liên phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-163",
+    "topic": "review",
+    "formula": "CO2",
+    "name": "Carbon dioxide",
+    "kind": "molecular",
+    "principle": "Các liên kết C=O phân cực nhưng phân tử không phân cực.",
+    "tip": "Hình dạng thẳng làm tổng moment lưỡng cực triệt tiêu.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-164",
+    "topic": "review",
+    "formula": "C2H4",
+    "name": "Ethene",
+    "kind": "molecular",
+    "principle": "C=C gồm 1σ và 1π; bốn C–H là 4σ.",
+    "tip": "Toàn phân tử gồm 5σ và 1π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-165",
+    "topic": "review",
+    "formula": "C2H2",
+    "name": "Ethyne",
+    "kind": "molecular",
+    "principle": "C≡C gồm 1σ và 2π; hai C–H là 2σ.",
+    "tip": "Toàn phân tử gồm 3σ và 2π.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-166",
+    "topic": "review",
+    "formula": "SF6",
+    "name": "Sulfur hexafluoride",
+    "kind": "molecular",
+    "principle": "S–F phân cực; phân tử bát diện đều không phân cực.",
+    "tip": "Ngoại lệ vượt octet trong Lewis.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-167",
+    "topic": "review",
+    "formula": "BF3",
+    "name": "Boron trifluoride",
+    "kind": "molecular",
+    "principle": "B trung tâm chỉ có 6 electron trong Lewis cơ bản.",
+    "tip": "Ngoại lệ thiếu octet dù các liên kết B–F phân cực.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  },
+  {
+    "id": "CHAT-168",
+    "topic": "review",
+    "formula": "CH3OH",
+    "name": "Methanol",
+    "kind": "molecular",
+    "principle": "Có liên kết cộng hóa trị phân cực và liên kết hydrogen giữa các phân tử.",
+    "tip": "Phân biệt liên kết trong phân tử với tương tác giữa phân tử.",
+    "origin": "Bổ sung học liệu và đối chiếu kiến thức phổ thông; không mặc định mọi chất có trong tài liệu Word gốc."
+  }
+]
